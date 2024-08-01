@@ -729,10 +729,10 @@ video::-webkit-media-controls {
 }
 
 .loader_container {
-  display: flex;
-  justify-content: center; /* Центрирование по горизонтали */
-  align-items: center; /* Центрирование по вертикали */
-  height: 100vh; /* Занимает всю высоту окна */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 .loader {
   width: 60px;
@@ -902,8 +902,5 @@ video::-webkit-media-controls {
   }
   .back_link {
     top: 5%;
-  }
-  .loader_container {
-    height: 90vh;
   }
 }
