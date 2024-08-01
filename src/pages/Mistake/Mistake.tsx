@@ -3,7 +3,11 @@ import mistakeVideo from "../../assets/mistakeVideo.mp4";
 import { Button } from "../../components/Button";
 import mistakeGif from "../../assets/mistake.gif";
 import { Link } from "react-router-dom";
+import { useEffect } from "react";
 export const Mistake = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0); // Прокручиваем страницу вверх
+  }, []);
   return (
     <div className="track_page">
       <Link to="/" className="back_link">
