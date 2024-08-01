@@ -5,14 +5,22 @@ import { Mistake } from "./pages/Mistake/Mistake";
 import { NotFound } from "./pages/NotFound/NotFound";
 import { Footer } from "./components/Footer";
 import { useLocation } from "react-router-dom";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { Loader } from "./components/Loader";
 function App() {
   const { pathname } = useLocation();
-
+  const [isLoading, setIsLoading] = useState(true);
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
-
+  useEffect(() => {
+    setTimeout(() => {
+      setIsLoading(false);
+    }, 3000);
+  }, []);
+  if (isLoading) {
+    return <Loader />;
+  }
   return (
     <>
       <div>

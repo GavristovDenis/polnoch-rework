@@ -713,6 +713,31 @@ video::-webkit-media-controls {
     font-size: 50px;
   }
 }
+
+.loader_container {
+  display: flex;
+  justify-content: center; /* Центрирование по горизонтали */
+  align-items: center; /* Центрирование по вертикали */
+  height: 100vh; /* Занимает всю высоту окна */
+}
+.loader {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: animloader 1s linear infinite;
+}
+
+@keyframes animloader {
+  0% {
+    box-shadow: -72px 0 #ce0000 inset;
+  }
+  100% {
+    box-shadow: 48px 0 #ce0000 inset;
+  }
+}
+
 @media (max-width: 768px) {
   .track_page_video {
     height: 250px;
@@ -750,6 +775,9 @@ video::-webkit-media-controls {
   .track_text {
     margin-left: 0px;
     width: 480px;
+  }
+  .video_button_content {
+    top: 24%;
   }
 }
 
@@ -846,5 +874,16 @@ video::-webkit-media-controls {
   }
   .track_page_top_block > *:not(:last-child) {
     margin-bottom: 30px;
+  }
+  .link.clicked {
+    transform: scale(1.1); /* Увеличиваем размер */
+    transition: transform 0.3s ease; /* Плавный переход */
+  }
+  .gif_button.clicked {
+    transform: scale(1.1); /* Увеличиваем размер изображения */
+    transition: transform 0.7s ease; /* Плавный переход */
+  }
+  .video_button_content {
+    top: 32%;
   }
 }

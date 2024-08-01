@@ -17,12 +17,12 @@ export const MainPage = () => {
 
       <div className="mainpage_tracks">
         <div className="buttons_container">
-          {window.screen.width < 1100 ? (
+          {window.screen.width < 1024 ? (
             <>
               <TrackButtonGif
                 url={mistakeGif}
                 linkTo="/mistake"
-                title="последняя ошибка"
+                title="первая ошибка"
               />
               <TrackButtonGif
                 url={neverlandGif}
