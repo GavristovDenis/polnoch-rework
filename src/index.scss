@@ -771,6 +771,10 @@ video::-webkit-media-controls {
   .custom_button {
     height: 45px;
     width: 200px;
+    &:hover {
+      font-size: 16px;
+      box-shadow: 0px 0px 0px rgb(0, 0, 0);
+    }
   }
   .track_page_track_name {
     font-size: 25px;
@@ -833,6 +837,10 @@ video::-webkit-media-controls {
     width: 300px;
     height: 60px;
     font-size: 16px;
+    &:hover {
+      font-size: 16px;
+      box-shadow: 0px 0px 0px rgb(0, 0, 0);
+    }
   }
   .track_page_band_name {
     font-size: 24px;
