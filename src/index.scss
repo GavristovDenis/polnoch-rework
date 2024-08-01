@@ -698,6 +698,20 @@ video::-webkit-media-controls {
   text-align: center;
   vertical-align: middle;
 }
+
+.back_link {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.5s;
+  font-size: 20px;
+  position: absolute;
+  top: 3%;
+  left: 3%;
+  &:hover {
+    transition: 0.5s;
+    color: #ff0000;
+  }
+}
 @media (max-width: 1024px) {
   .track_page_video {
     height: 300px;

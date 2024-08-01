@@ -2,9 +2,13 @@ import { VideoPlayer } from "../../components/VideoPlayer";
 import mistakeVideo from "../../assets/mistakeVideo.mp4";
 import { Button } from "../../components/Button";
 import mistakeGif from "../../assets/mistake.gif";
+import { Link } from "react-router-dom";
 export const Mistake = () => {
   return (
     <div className="track_page">
+      <Link to="/" className="back_link">
+        назад
+      </Link>
       {window.screen.width < 700 ? (
         <div className="track_page_top_block">
           <div className="track_page_track_info">
