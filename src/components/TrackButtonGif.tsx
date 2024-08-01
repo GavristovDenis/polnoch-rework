@@ -1,4 +1,4 @@
-import { FC } from "react";
+import { FC, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useState } from "react";
 
@@ -26,6 +26,9 @@ export const TrackButtonGif: FC<TrackButtonProps> = ({
       navigate(linkTo);
     }, 1000);
   };
+  useEffect(() => {
+    setClicked(false);
+  }, []);
 
   return (
     <div className="video_button_container">
