@@ -661,6 +661,10 @@ video::-webkit-media-controls {
     font-size: 17px;
     box-shadow: 0px 0px 15px red;
   }
+  &:focus {
+    font-size: 17px;
+    box-shadow: 0px 0px 15px red;
+  }
 }
 
 .track_page_track_info {
@@ -708,6 +712,10 @@ video::-webkit-media-controls {
   top: 3%;
   left: 3%;
   &:hover {
+    transition: 0.5s;
+    color: #ff0000;
+  }
+  &:focus {
     transition: 0.5s;
     color: #ff0000;
   }
