@@ -23,6 +23,7 @@ export const VideoPlayer: FC<VideoPlayerProps> = ({ id }) => {
       listType: "playlist",
       list: playlistId,
       autoplay: "1",
+      mute: "1",
     },
     suggestedQuality: "hd720",
   };
