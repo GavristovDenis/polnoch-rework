@@ -1,4 +1,4 @@
-import { VideoPlayer } from "../../components/VideoPlayer";
+// import { VideoPlayer } from "../../components/VideoPlayer";
 import mistakeVideo from "../../assets/mistakeVideo.mp4";
 import { Button } from "../../components/Button";
 import mistakeGif from "../../assets/mistake.gif";
@@ -53,9 +53,9 @@ export const Mistake = () => {
       )}
 
       <div className="track_page_bottom_block">
-        <div className="youtube_video">
+        {/* <div className="youtube_video">
           <VideoPlayer id="TLGG92Dr1RSxdOEzMTA3MjAyNA" />
-        </div>
+        </div> */}
         <div className="track_text">
           … не уверен, что смог бы объяснить кому-то. уже сложно восстановить по
           памяти что-то конкретное, только образы и очертания, но даже они не

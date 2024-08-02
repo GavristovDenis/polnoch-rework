@@ -1,4 +1,4 @@
-import { VideoPlayer } from "../../components/VideoPlayer";
+// import { VideoPlayer } from "../../components/VideoPlayer";
 import neverlandVideo from "../../assets/neverlandVideo.mp4";
 import { Button } from "../../components/Button";
 import neverlandGif from "../../assets/never.gif";
@@ -52,9 +52,9 @@ export const Neverland = () => {
         </div>
       )}
       <div className="track_page_bottom_block">
-        <div className="youtube_video">
-          <VideoPlayer id="TLGGzcZsibIY4D0zMTA3MjAyNA" />
-        </div>
+        {/* <div className="youtube_video">
+          <VideoPlayer id="" />
+        </div> */}
         <div className="track_text">
           М
           <br />

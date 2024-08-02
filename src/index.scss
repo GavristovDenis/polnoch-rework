@@ -648,7 +648,7 @@ video::-webkit-media-controls {
 
 .custom_button {
   color: white;
-  border-radius: 30px;
+  border-radius: 5px;
   background: red;
   border: none;
   height: 60px;
@@ -677,8 +677,6 @@ video::-webkit-media-controls {
 
 .track_text {
   font-size: 20px;
-  width: 650px;
-  margin-left: 10%;
 }
 
 .track_info_and_play_button {
@@ -811,7 +809,7 @@ video::-webkit-media-controls {
 
   .main_gif {
     width: 100%; /* Ширина изображения равна ширине контейнера */
-    height: 90vh; /* Автоматическая высота */
+    height: 80vh; /* Автоматическая высота */
     object-fit: cover; /* Обрезать изображение по центру */
   }
 
@@ -868,7 +866,7 @@ video::-webkit-media-controls {
     font-size: 15px;
   }
   .track_text {
-    width: 340px;
+    width: 319px;
     font-size: 17px;
   }
   .youtube_video {
