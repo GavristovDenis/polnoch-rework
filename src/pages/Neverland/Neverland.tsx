@@ -43,8 +43,7 @@ export const Neverland = () => {
 
           <div className="track_info_and_play_button">
             <div className="track_page_track_info">
-              <span className="track_page_track_name"> первая ошибка</span>{" "}
-              <br />
+              <span className="track_page_track_name"> неверленд</span> <br />
               <br /> <span className="track_page_band_name">без обид</span>
             </div>
             <Button to="https://band.link/bb_error" />
