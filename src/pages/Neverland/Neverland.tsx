@@ -16,7 +16,7 @@ export const Neverland = () => {
       {window.screen.width < 700 ? (
         <div className="track_page_top_block">
           <div className="track_page_track_info">
-            <span className="track_page_track_name"> первая ошибка</span> <br />
+            <span className="track_page_track_name"> неверленд</span> <br />
             <br /> <span className="track_page_band_name">без обид</span>
           </div>
           <img
