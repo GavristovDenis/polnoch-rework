@@ -803,8 +803,12 @@ video::-webkit-media-controls {
     width: 100%; /* Ширина контейнера */
     overflow: hidden; /* Обрезать лишнее */
   }
+  .track_page_bottom_block {
+    margin-top: 0px;
+  }
   .mainpage_tracks {
     height: 85vh;
+    margin-bottom: 280px;
   }
 
   .main_gif {
@@ -834,7 +838,7 @@ video::-webkit-media-controls {
   .custom_button {
     width: 300px;
     height: 60px;
-    margin-top: 15px;
+    margin-top: 25px;
     font-size: 16px;
     &:hover {
       font-size: 16px;
@@ -881,9 +885,7 @@ video::-webkit-media-controls {
   .buttons_container > * {
     margin-bottom: 30px;
   }
-  .footer {
-    margin-top: 240px;
-  }
+
   .mainpage_tracks {
     :nth-child(1n) {
       margin-bottom: 30px;
@@ -908,6 +910,7 @@ video::-webkit-media-controls {
     top: 32%;
   }
   .back_link {
+    left: 9%;
     top: 5%;
   }
 }
