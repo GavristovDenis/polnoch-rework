@@ -894,6 +894,7 @@ video::-webkit-media-controls {
   }
   .track_page_top_block {
     flex-direction: column;
+    height: 95vh;
   }
   .track_page_top_block > *:not(:last-child) {
     margin-bottom: 30px;
