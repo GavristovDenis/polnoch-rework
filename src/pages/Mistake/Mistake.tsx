@@ -58,7 +58,13 @@ export const Mistake = () => {
                 ? "500"
                 : "478"
             }
-            height="850"
+            height={
+              window.screen.width <= 500
+                ? "550"
+                : window.screen.width <= 1024
+                ? "680"
+                : "850"
+            }
             frameBorder="0"
             allow="autoplay"
             allowFullScreen
