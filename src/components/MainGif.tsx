@@ -6,7 +6,7 @@ const GifWithTextOverlay = () => {
       <img src={GifBackground} alt="Gif Background" className="main_gif" />
       <div className="text-overlay">
         <div className="title">
-          добро пожаловать <br /> в полночь
+          добро пожаловать <br /> в Полночь
         </div>
         <br />
         <div className="sub_title">

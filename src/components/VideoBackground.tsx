@@ -8,7 +8,7 @@ const VideoBackground = () => {
       </video>
       <div className="content">
         <div className="title">
-          добро пожаловать <br /> в полночь
+          добро пожаловать <br /> в Полночь
         </div>
         <div className="sub_title">
           место, где исполняются желания <br />
