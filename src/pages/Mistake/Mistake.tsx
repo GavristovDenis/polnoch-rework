@@ -1,4 +1,3 @@
-// import { VideoPlayer } from "../../components/VideoPlayer";
 import mistakeVideo from "../../assets/mistakeVideo.mp4";
 import { Button } from "../../components/Button";
 import mistakeGif from "../../assets/mistake.gif";
@@ -49,9 +48,23 @@ export const Mistake = () => {
       )}
 
       <div className="track_page_bottom_block">
-        {/* <div className="youtube_video">
-          <VideoPlayer id="TLGG92Dr1RSxdOEzMTA3MjAyNA" />
-        </div> */}
+        <div className="youtube_video">
+          <iframe
+            src={`https://player.vimeo.com/video/997779491?autoplay=1&muted=1&loop=1`}
+            width={
+              window.screen.width <= 500
+                ? "319"
+                : window.screen.width <= 1024
+                ? "500"
+                : "478"
+            }
+            height="850"
+            frameBorder="0"
+            allow="autoplay"
+            allowFullScreen
+            title="Vimeo Video"
+          ></iframe>
+        </div>
         <div className="track_text">
           … не уверен, что смог бы объяснить кому-то. уже сложно восстановить по
           памяти что-то конкретное, только образы и очертания, но даже они не
@@ -87,8 +100,9 @@ export const Mistake = () => {
           часом мне становится всё труднее самому в это поверить, настолько
           здесь всё изменилось. может я вовсе не здесь был…
         </div>
-        <br />
       </div>
+
+      <br />
     </div>
   );
 };

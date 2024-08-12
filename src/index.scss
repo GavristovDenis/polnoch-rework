@@ -677,6 +677,7 @@ video::-webkit-media-controls {
 
 .track_text {
   font-size: 20px;
+  margin-left: 5%;
 }
 
 .track_info_and_play_button {
@@ -788,6 +789,7 @@ video::-webkit-media-controls {
   .youtube_video {
     display: flex;
     justify-content: center;
+    height: 900px;
   }
   .track_text {
     margin-left: 0px;
@@ -877,7 +879,7 @@ video::-webkit-media-controls {
   }
   .youtube_video {
     width: 400px;
-    height: 650px;
+    height: 620px;
   }
 
   .buttons_container {

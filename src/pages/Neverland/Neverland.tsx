@@ -1,4 +1,3 @@
-// import { VideoPlayer } from "../../components/VideoPlayer";
 import neverlandVideo from "../../assets/neverlandVideo.mp4";
 import { Button } from "../../components/Button";
 import neverlandGif from "../../assets/never.gif";
@@ -47,9 +46,29 @@ export const Neverland = () => {
         </div>
       )}
       <div className="track_page_bottom_block">
-        {/* <div className="youtube_video">
-          <VideoPlayer id="" />
-        </div> */}
+        <div className="youtube_video">
+          <iframe
+            src={`https://player.vimeo.com/video/997790529?autoplay=1&muted=1&loop=1`}
+            width={
+              window.screen.width <= 500
+                ? "319"
+                : window.screen.width <= 1024
+                ? "500"
+                : "478"
+            }
+            height={
+              window.screen.width <= 500
+                ? "550"
+                : window.screen.width <= 1024
+                ? "680"
+                : "850"
+            }
+            frameBorder="0"
+            allow="autoplay"
+            allowFullScreen
+            title="Vimeo Video"
+          ></iframe>
+        </div>
         <div className="track_text">
           М
           <br />
