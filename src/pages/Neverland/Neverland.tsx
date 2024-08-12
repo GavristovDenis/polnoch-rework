@@ -3,16 +3,12 @@ import neverlandVideo from "../../assets/neverlandVideo.mp4";
 import { Button } from "../../components/Button";
 import neverlandGif from "../../assets/never.gif";
 import { useEffect } from "react";
-import { Link } from "react-router-dom";
 export const Neverland = () => {
   useEffect(() => {
     window.scrollTo(0, 0); // Прокручиваем страницу вверх
   }, []);
   return (
     <div className="track_page">
-      <Link to="/" className="back_link">
-        назад
-      </Link>
       {window.screen.width < 700 ? (
         <div className="track_page_top_block">
           <div className="track_page_track_info">
