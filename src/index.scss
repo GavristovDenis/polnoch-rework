@@ -648,7 +648,6 @@ video::-webkit-media-controls {
 
 .custom_button {
   color: white;
-  border-radius: 5px;
   background: red;
   border: none;
   height: 60px;
@@ -710,6 +709,114 @@ video::-webkit-media-controls {
     transition: 0.5s;
     color: #ff0000;
   }
+}
+
+.cypher_hidden_text {
+  display: none;
+}
+.cypher_container {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pin-code {
+  padding: 0;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+  width: 25%;
+}
+
+.pin-code input {
+  border: none;
+  text-align: center;
+  width: 48px;
+  height: 48px;
+  font-size: 36px;
+  background-color: #000000;
+  border-bottom: 1px solid white;
+  color: white;
+  font-family: "GNUTypewriter";
+  margin-right: 5px;
+}
+
+.pin-code input:focus {
+  outline: none;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+@keyframes grain {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  10% {
+    transform: translate(-5%, -10%);
+  }
+  20% {
+    transform: translate(-15%, 5%);
+  }
+  30% {
+    transform: translate(5%, -25%);
+  }
+  40% {
+    transform: translate(-5%, 25%);
+  }
+  50% {
+    transform: translate(-15%, 10%);
+  }
+  60% {
+    transform: translate(15%, 0%);
+  }
+  70% {
+    transform: translate(0%, 15%);
+  }
+  80% {
+    transform: translate(5%, 35%);
+  }
+  90% {
+    transform: translate(-10%, 10%);
+  }
+}
+
+.glitch_text_never {
+  position: relative;
+  color: white; /* Цвет текста */
+  font-size: 20px; /* Размер шрифта */
+  text-shadow: 1px 1px 0 rgba(255, 0, 0, 0.8), -1px -1px 0 rgba(255, 0, 0, 0.8),
+    1px -1px 0 rgba(255, 0, 0, 0.8), -1px 1px 0 rgba(255, 0, 0, 0.8);
+  animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+  0% {
+    text-shadow: 1px 1px 0 rgba(255, 0, 0, 0.8),
+      -1px -1px 0 rgba(255, 0, 0, 0.8), 1px -1px 0 rgba(255, 0, 0, 0.8),
+      -1px 1px 0 rgba(255, 0, 0, 0.8);
+    transform: translate(0);
+  }
+
+  20% {
+    text-shadow: -2px -2px 0 rgba(255, 0, 0, 0.8),
+      -2px -2px 0 rgba(255, 0, 0, 0.8), -2px -2px 0 rgba(255, 0, 0, 0.8),
+      -2px -2px 0 rgba(255, 0, 0, 0.8);
+    transform: translate(-2px, -2px);
+  }
+
+  40% {
+    text-shadow: -1px -1px 0 rgba(255, 0, 0, 0.8),
+      -1px -1px 0 rgba(255, 0, 0, 0.8), -1px -1px 0 rgba(255, 0, 0, 0.8),
+      -1px -1px 0 rgba(255, 0, 0, 0.8);
+    transform: translate(1px, -1px);
+  }
+
+  // Добавьте дополнительные ключевые кадры для более сложного эффекта
 }
 
 @media (max-width: 1024px) {
