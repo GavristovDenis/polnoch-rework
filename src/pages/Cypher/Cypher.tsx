@@ -52,7 +52,6 @@ export const Cypher: FC = () => {
             />
           ))}
         </div>
-        <span className="cypher_hidden_text">ашэр</span>
       </div>
     </div>
   );
