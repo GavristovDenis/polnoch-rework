@@ -20,10 +20,16 @@ export const MainPage = () => {
           {window.screen.width < 1024 ? (
             <>
               <TrackButtonGif
+                url={neverlandGif}
+                linkTo="/neverland"
+                title="неверленд"
+              />
+              <TrackButtonGif
                 url={mistakeGif}
                 linkTo="/mistake"
                 title="первая ошибка"
               />
+
               <TrackButtonGif
                 url={neverlandGif}
                 linkTo="/neverland"
@@ -33,10 +39,16 @@ export const MainPage = () => {
           ) : (
             <>
               <TrackButton
+                url={neverlandVideo}
+                linkTo="/neverland"
+                title="тяжелых последствий"
+              />
+              <TrackButton
                 url={mistakeVideo}
                 linkTo="/mistake"
                 title="первая ошибка"
               />
+
               <TrackButton
                 url={neverlandVideo}
                 linkTo="/neverland"

@@ -65,7 +65,7 @@ video::-webkit-media-controls {
 }
 
 .video_button {
-  height: 500px;
+  height: 400px;
   border-radius: 50%;
   overflow: hidden;
   transition: 0.5s;
@@ -73,7 +73,7 @@ video::-webkit-media-controls {
   text-align: center;
   vertical-align: middle;
   &:hover {
-    height: 520px;
+    height: 420px;
     transition: 0.5s;
   }
 }
@@ -91,12 +91,12 @@ video::-webkit-media-controls {
 
 .video_button_content {
   position: absolute;
-  top: 43%;
+  top: 35%;
   left: 0;
 
   opacity: 0;
   transition: opacity 0.3s ease;
-  font-size: 34px;
+  font-size: 28px;
   color: white;
   width: 100%;
   text-align: center;
@@ -110,7 +110,6 @@ video::-webkit-media-controls {
 
 .footer {
   height: 60px;
-
   display: flex;
   align-items: center;
   justify-content: center;
@@ -688,7 +687,7 @@ video::-webkit-media-controls {
 }
 
 .gif_button {
-  height: 330px;
+  height: 280px;
   border-radius: 50%;
   overflow: hidden;
   transition: 0.5s;
@@ -922,7 +921,7 @@ input::-webkit-inner-spin-button {
   }
   .mainpage_tracks {
     height: 85vh;
-    margin-bottom: 280px;
+    margin-bottom: 500px;
   }
 
   .main_gif {
@@ -1021,7 +1020,8 @@ input::-webkit-inner-spin-button {
     transition: transform 0.7s ease; /* Плавный переход */
   }
   .video_button_content {
-    top: 32%;
+    top: 30%;
+    font-size: 28px;
   }
   .back_link {
     left: 9%;
