@@ -12,13 +12,13 @@ export const Consequences = () => {
       {window.screen.width < 700 ? (
         <div className="track_page_top_block">
           <div className="track_page_track_info">
-            <span className="track_page_track_name"> тяжелых последствий</span>{" "}
+            <span className="track_page_track_name"> тяжёлых последствий</span>{" "}
             <br />
             <br /> <span className="track_page_band_name">без обид</span>
           </div>
           <img
             src={consequencesGif}
-            alt="тяжелых последствий"
+            alt="тяжёлых последствий"
             className="track_page_video"
           />
 
@@ -42,7 +42,7 @@ export const Consequences = () => {
             <div className="track_page_track_info">
               <span className="track_page_track_name">
                 {" "}
-                тяжелых последствий
+                тяжёлых последствий
               </span>{" "}
               <br />
               <br /> <span className="track_page_band_name">без обид</span>

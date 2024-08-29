@@ -24,7 +24,7 @@ export const MainPage = () => {
               <TrackButtonGif
                 url={conseqeuncesGif}
                 linkTo="/consequences"
-                title="тяжелых последствий"
+                title="тяжёлых последствий"
               />
               <TrackButtonGif
                 url={mistakeGif}
@@ -43,7 +43,7 @@ export const MainPage = () => {
               <TrackButton
                 url={consequencesVideo}
                 linkTo="/consequences"
-                title="тяжелых последствий"
+                title="тяжёлых последствий"
               />
               <TrackButton
                 url={mistakeVideo}
