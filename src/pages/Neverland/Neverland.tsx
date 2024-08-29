@@ -2,7 +2,7 @@ import neverlandVideo from "../../assets/neverlandVideo.mp4";
 import { Button } from "../../components/Button";
 import neverlandGif from "../../assets/never.gif";
 import { useEffect } from "react";
-import { Link } from "react-router-dom";
+
 export const Neverland = () => {
   useEffect(() => {
     window.scrollTo(0, 0); // Прокручиваем страницу вверх
@@ -90,10 +90,10 @@ export const Neverland = () => {
           абсолютно чужое. забавно, мы с тобой как школьные друзья, увидевшиеся
           на смертном одре. долго же ты от меня прятался. непозволительно долго
           для старого друга. так и быть, можешь не захлёбываться в раскаяниях.
-          лучше скажи мне,{" "}
-          <Link to="/cypher" style={{ textDecoration: "none" }}>
-            <span className="glitch_text_never">зачем ты здесь?</span>
-          </Link>
+          лучше скажи мне, зачем ты здесь?
+          {/* <Link to="/cypher" style={{ textDecoration: "none" }}> */}
+          {/* <span className="glitch_text_never"></span> */}
+          {/* </Link> */}
         </div>
       </div>
     </div>

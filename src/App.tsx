@@ -7,10 +7,7 @@ import { Footer } from "./components/Footer";
 import { useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { Loader } from "./components/Loader";
-import { Cypher } from "./pages/Cypher/Cypher";
-import { Warning } from "./pages/Warning/Warning";
-import { PrivateCypherRoute } from "./PrivateCypherRoute";
-import { Asher } from "./pages/Asher/Asher";
+import { Consequences } from "./pages/Consequences/Consequences";
 
 function App() {
   const { pathname } = useLocation();
@@ -37,12 +34,13 @@ function App() {
           <Route path="/" element={<MainPage />} />
           <Route path="/neverland" element={<Neverland />} />
           <Route path="/mistake" element={<Mistake />} />
+          <Route path="/consequences" element={<Consequences />} />
           <Route path="*" element={<NotFound />} />
-          <Route path="/cypher" element={<Cypher />} />
+          {/* <Route path="/cypher" element={<Cypher />} />
           <Route element={<PrivateCypherRoute />}>
             <Route path="/asher" element={<Asher />} />
           </Route>
-          <Route path="/warning" element={<Warning />} />
+          <Route path="/warning" element={<Warning />} /> */}
         </Routes>
         {pathname !== "/cypher" &&
         pathname !== "/warning" &&

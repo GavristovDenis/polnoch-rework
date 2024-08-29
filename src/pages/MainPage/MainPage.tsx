@@ -1,11 +1,13 @@
 import VideoBackground from "../../components/VideoBackground";
 import neverlandVideo from "../../assets/neverlandVideo.mp4";
+import consequencesVideo from "../../assets/consequencesVideo.mp4";
 import mistakeVideo from "../../assets/mistakeVideo.mp4";
 import { TrackButton } from "../../components/TrackButton";
 import GifWithTextOverlay from "../../components/MainGif";
 import { TrackButtonGif } from "../../components/TrackButtonGif";
 import neverlandGif from "../../assets/never.gif";
 import mistakeGif from "../../assets/mistake.gif";
+import conseqeuncesGif from "../../assets/consequencesGif.gif";
 export const MainPage = () => {
   return (
     <div className="mainpage">
@@ -20,9 +22,9 @@ export const MainPage = () => {
           {window.screen.width < 1024 ? (
             <>
               <TrackButtonGif
-                url={neverlandGif}
-                linkTo="/neverland"
-                title="неверленд"
+                url={conseqeuncesGif}
+                linkTo="/consequences"
+                title="тяжелых последствий"
               />
               <TrackButtonGif
                 url={mistakeGif}
@@ -39,8 +41,8 @@ export const MainPage = () => {
           ) : (
             <>
               <TrackButton
-                url={neverlandVideo}
-                linkTo="/neverland"
+                url={consequencesVideo}
+                linkTo="/consequences"
                 title="тяжелых последствий"
               />
               <TrackButton
