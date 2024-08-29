@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 export const Consequences = () => {
   useEffect(() => {
-    window.scrollTo(0, 0); // Прокручиваем страницу вверх
+    window.scrollTo(0, 0);
   }, []);
   return (
     <div className="track_page">
@@ -22,7 +22,7 @@ export const Consequences = () => {
             className="track_page_video"
           />
 
-          <Button to="https://band.link/bb_error" />
+          <Button to="https://band.link/psldstv" />
         </div>
       ) : (
         <div className="track_page_top_block">
