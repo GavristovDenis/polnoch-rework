@@ -45,7 +45,7 @@ function App() {
         {pathname !== "/cypher" &&
         pathname !== "/warning" &&
         pathname !== "/asher" &&
-        pathname !== "/not_found" ? ( // Добавляем условие для NotFound
+        pathname !== "*" ? ( // Добавляем условие для NotFound
           <Footer />
         ) : null}
       </div>
