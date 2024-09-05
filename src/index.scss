@@ -72,8 +72,9 @@ video::-webkit-media-controls {
   position: relative;
   text-align: center;
   vertical-align: middle;
+  transition: 0.5s;
   &:hover {
-    height: 420px;
+    transform: scale(1.15);
     transition: 0.5s;
   }
 }
