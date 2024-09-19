@@ -1,13 +1,10 @@
 import { Route, Routes } from "react-router-dom";
-import { MainPage } from "./pages/MainPage/MainPage";
-import { Neverland } from "./pages/Neverland/Neverland";
-import { Mistake } from "./pages/Mistake/Mistake";
-import { NotFound } from "./pages/NotFound/NotFound";
 import { Footer } from "./components/Footer";
 import { useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { Loader } from "./components/Loader";
-import { Consequences } from "./pages/Consequences/Consequences";
+import { NotAvailable } from "./pages/NotAvailable/NotAvailable";
+import { NotFound } from "./pages/NotFound/NotFound";
 
 function App() {
   const { pathname } = useLocation();
@@ -31,11 +28,12 @@ function App() {
     <>
       <div>
         <Routes>
-          <Route path="/" element={<MainPage />} />
-          <Route path="/neverland" element={<Neverland />} />
+          <Route path="/" element={<NotAvailable />} />
+          <Route path="*" element={<NotFound />} />
+          {/* <Route path="/neverland" element={<Neverland />} />
           <Route path="/mistake" element={<Mistake />} />
           <Route path="/consequences" element={<Consequences />} />
-          <Route path="*" element={<NotFound />} />
+          <Route path="*" element={<NotFound />} /> */}
           {/* <Route path="/cypher" element={<Cypher />} />
           <Route element={<PrivateCypherRoute />}>
             <Route path="/asher" element={<Asher />} />
@@ -45,7 +43,8 @@ function App() {
         {pathname !== "/cypher" &&
         pathname !== "/warning" &&
         pathname !== "/asher" &&
-        pathname !== "*" ? ( // Добавляем условие для NotFound
+        pathname !== "*" &&
+        pathname !== "/" ? ( // Добавляем условие для NotFound
           <Footer />
         ) : null}
       </div>

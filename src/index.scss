@@ -838,6 +838,13 @@ input::-webkit-inner-spin-button {
   // Добавьте дополнительные ключевые кадры для более сложного эффекта
 }
 
+.not_available_container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 @media (max-width: 1024px) {
   .track_page_video {
     height: 300px;
@@ -953,6 +960,13 @@ input::-webkit-inner-spin-button {
 }
 
 @media (max-width: 500px) {
+  .layers::before,
+  .layers::after {
+    content: attr(data-text);
+    position: absolute;
+    width: 75%;
+    z-index: -1;
+  }
   .buttons_container {
     margin: 0px 100px;
   }
