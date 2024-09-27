@@ -3,7 +3,7 @@ import { Navigate } from "react-router-dom";
 import { useStore } from "./store/store";
 
 export const PrivateCypherRoute = () => {
-  const { passedCypher } = useStore();
+  const { didEnter } = useStore();
 
-  return passedCypher ? <Outlet /> : <Navigate to="/warning" />;
+  return didEnter ? <Outlet /> : <Navigate to="/warning" />;
 };

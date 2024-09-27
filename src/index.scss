@@ -770,6 +770,33 @@ input::-webkit-inner-spin-button {
   margin: 0;
 }
 
+.maze_container {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./assets/podval.jpg"); /* Правильный синтаксис */
+  background-size: cover; /* Чтобы изображение заполнило весь контейнер */
+  background-position: center; /* Центрирование изображения */
+}
+
+.maze_text {
+  transition: transform 0.3s; /* Плавный переход для изменения размера */
+  cursor: pointer;
+}
+
+.maze_text:hover {
+  transform: scale(1.1); /* Увеличение размера на 20% при наведении */
+  text-shadow: 0px 0px 3px white;
+}
+.not_available_container {
+  transition: opacity 1s ease;
+}
+
+.fade-out {
+  opacity: 0;
+}
+
 @keyframes grain {
   0%,
   100% {
