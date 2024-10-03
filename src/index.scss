@@ -738,7 +738,7 @@ video::-webkit-media-controls {
   width: 80%;
   padding: 10px;
   position: absolute;
-  bottom: 25%;
+  bottom: 0%;
 }
 .cypher_opener {
   height: 150px;
@@ -911,7 +911,7 @@ input::-webkit-inner-spin-button {
   cursor: pointer;
   font-size: 30px;
   position: absolute;
-  bottom: 15%;
+  bottom: 80%;
   &:hover {
     text-shadow: 0px 0px 3px white;
   }
