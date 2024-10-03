@@ -47,20 +47,25 @@ export const Cypher: FC = () => {
   }, []);
 
   useEffect(() => {
-    if (cypherValue.join("") === "црбр") {
-      if (audioRef.current) {
-        audioRef.current.play().catch((error) => {
-          console.error("Error playing audio:", error);
-        });
-        setFadeToBlack(true);
-      }
+    if (cypherValue.join("").length === 4) {
+      if (cypherValue.join("") === "црбр") {
+        if (audioRef.current) {
+          audioRef.current.play().catch((error) => {
+            console.error("Error playing audio:", error);
+          });
+          setFadeToBlack(true);
+        }
 
-      setTimeout(() => {
-        setPassedCypher(true);
-        navigate("/light");
-      }, 3000);
+        setTimeout(() => {
+          setPassedCypher(true);
+          navigate("/light");
+        }, 3000);
+      } else {
+        audioRefCypherClose.current.play();
+        setCypherValue(["", "", "", ""]);
+      }
     }
-  }, [cypherValue, setPassedCypher, navigate]);
+  }, [cypherValue, setPassedCypher, navigate, setCypherValue]);
 
   return (
     <div

@@ -35,14 +35,6 @@ export const Labyrynth = () => {
       navigate("/2");
     }, 3000);
   };
-  const handleGoBack = () => {
-    audioRef.current.play();
-    setDidEnter(true);
-    setFadeToBlack(true);
-    setTimeout(() => {
-      navigate("/21");
-    }, 3000);
-  };
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -68,9 +60,6 @@ export const Labyrynth = () => {
       }}
     >
       <div className="labyrynth_buttons">
-        <div className="labyrynth_back_button" onClick={handleGoBack}>
-          назад
-        </div>
         <div className="labyrynth_forward_button" onClick={handleGoForward}>
           вперёд
         </div>
