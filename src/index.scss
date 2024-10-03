@@ -762,7 +762,7 @@ video::-webkit-media-controls {
   transition: 0.5s;
   border: none;
   text-align: center;
-  width: 48px; /* Фиксированная ширина */
+  width: 25px; /* Фиксированная ширина */
   height: 48px; /* Фиксированная высота */
   font-size: 36px;
   background-color: transparent;
@@ -775,8 +775,8 @@ video::-webkit-media-controls {
 
 .pin-code input:focus {
   outline: none; /* Убираем стандартное обрамление */
-  width: 50px; /* Фиксированная ширина */
-  height: 50px; /* Фиксированная высота */
+  width: 25px; /* Фиксированная ширина */
+  height: 48px; /* Фиксированная высота */
 }
 
 input::-webkit-outer-spin-button,
