@@ -55,7 +55,7 @@ export const ExtraLabyrynth2 = () => {
   return (
     <div
       style={{
-        transition: "opacity 3s ease, background-color 3s ease",
+        transition: "opacity 1s ease, background-color 1s ease",
         display: "flex",
         height: "100vh",
         justifyContent: "center",

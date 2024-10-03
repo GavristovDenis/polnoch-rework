@@ -15,7 +15,7 @@ export const Labyrynth9 = () => {
     setFadeToBlack(true);
     setDidEnter(true);
     setTimeout(() => {
-      navigate("/extra_end");
+      navigate("/21");
     }, 3000);
   };
 
@@ -32,7 +32,7 @@ export const Labyrynth9 = () => {
     setDidEnter(true);
     setFadeToBlack(true);
     setTimeout(() => {
-      navigate("/21");
+      navigate("/end");
     }, 3000);
   };
   const handleGoBack = () => {
@@ -55,7 +55,7 @@ export const Labyrynth9 = () => {
   return (
     <div
       style={{
-        transition: "opacity 3s ease, background-color 3s ease",
+        transition: "opacity 1s ease, background-color 1s ease",
         display: "flex",
         height: "100vh",
         justifyContent: "center",

@@ -62,6 +62,7 @@ export const Reader = () => {
         >
           Пойти дальше
         </div>
+
         <div
           style={{ cursor: "pointer" }}
           className="maze_main_button_text"

@@ -736,7 +736,6 @@ video::-webkit-media-controls {
   align-items: center;
   justify-content: space-around;
   width: 80%;
-  background: rgba(0, 0, 0, 0.1);
   padding: 10px;
   position: absolute;
   bottom: 25%;
@@ -816,7 +815,8 @@ input::-webkit-inner-spin-button {
   width: 65%;
   bottom: 25%;
   background: rgba(0, 0, 0, 0.1);
-  flex-direction: row;
+  flex-direction: column;
+  align-items: center;
   justify-content: space-around;
   font-size: 30px;
   border-radius: 100px;
@@ -849,9 +849,29 @@ input::-webkit-inner-spin-button {
 .maze_main_button_text {
   cursor: pointer;
 }
+.maze_main_button_text_open {
+  cursor: pointer;
+  margin-right: 9%;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
 
 .maze_main_button_text:hover {
   text-shadow: 0px 0px 3px white;
+}
+
+.end_main_buttons_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  bottom: 20%;
+  height: 130px;
+  justify-content: space-around;
+  font-size: 30px;
+  width: 50%;
+  border-radius: 100px;
 }
 
 .reader_main_container {
@@ -973,6 +993,17 @@ input::-webkit-inner-spin-button {
   &:hover {
     text-shadow: 0px 0px 3px white;
   }
+}
+
+.end_main_container {
+  transition: opacity 3s ease, background-color 3s ease;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./assets/end.gif");
+  background-size: cover;
+  background-position: top center;
 }
 
 @keyframes grain {
@@ -1169,6 +1200,12 @@ input::-webkit-inner-spin-button {
   .cypher_opener {
     left: 0%;
   }
+  .cypher_text {
+    bottom: 100%;
+  }
+  .cypher_container {
+    bottom: 0%;
+  }
   .reader_buttons_container {
     flex-direction: column;
     align-items: center;
@@ -1187,6 +1224,9 @@ input::-webkit-inner-spin-button {
   }
   .labyrynth_back_button {
     right: 40%;
+  }
+  .maze_main_button_text_open {
+    margin-right: 0%;
   }
   .layers::before,
   .layers::after {

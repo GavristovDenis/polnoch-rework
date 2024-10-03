@@ -68,14 +68,32 @@ export const Cypher: FC = () => {
       style={{
         opacity: fadeToBlack ? 0 : opacity,
         backgroundColor: fadeToBlack ? "black" : "transparent",
+        position: "relative", // Позволяет позиционировать дочерние элементы относительно этого контейнера
       }}
     >
       <audio ref={audioRef} src={cypherAudio} />
-      {cypherOpen ? null : (
-        <div className="cypher_opener" onClick={handleOpenCypher} />
+
+      {/* Затемняющий слой */}
+      {cypherOpen && (
+        <div
+          className="overlay"
+          style={{
+            position: "absolute",
+            top: 0,
+            left: 0,
+            right: 0,
+            bottom: 0,
+            backgroundColor: "rgba(0, 0, 0, 0.5)", // Полупрозрачный черный цвет
+            zIndex: 0, // Слой под инпутами и кнопкой
+          }}
+        />
       )}
+
       {cypherOpen ? (
-        <div className="cypher_container">
+        <div
+          className="cypher_container"
+          style={{ position: "relative", zIndex: 1 }}
+        >
           <div className="pin-code">
             {cypherValue.map((value, index) => (
               <input
@@ -88,15 +106,17 @@ export const Cypher: FC = () => {
               />
             ))}
           </div>
-        </div>
-      ) : null}
-      {cypherOpen ? (
-        <div className="cypher_text" onClick={handleCloseCypher}>
-          Закрыть
+          <div className="cypher_text" onClick={handleCloseCypher}>
+            закрыть
+          </div>
         </div>
       ) : (
+        <div className="cypher_opener" onClick={handleOpenCypher} />
+      )}
+
+      {!cypherOpen && (
         <div className="cypher_text" onClick={handleGoAway}>
-          Назад
+          сбежать
         </div>
       )}
     </div>

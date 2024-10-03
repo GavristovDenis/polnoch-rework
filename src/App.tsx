@@ -90,10 +90,9 @@ function App() {
             <Route path="/21" element={<BadLabyrynth1 />} />
             <Route path="/22" element={<BadLabyrynth2 />} />
             <Route path="/23" element={<BadLabyrynth3 />} />
-            <Route path="/end" element={<End />} />
             <Route path="/extra_end" element={<ExtraEnd />} />
           </Route>
-
+          <Route path="/end" element={<End />} />
           {/* <Route path="/neverland" element={<Neverland />} />
           <Route path="/mistake" element={<Mistake />} />
           <Route path="/consequences" element={<Consequences />} />
