@@ -911,12 +911,21 @@ input::-webkit-inner-spin-button {
   cursor: pointer;
   font-size: 30px;
   position: absolute;
+  bottom: 15%;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+.cypher_text1 {
+  font-size: 30px;
+  cursor: pointer;
+  font-size: 30px;
+  position: absolute;
   bottom: 80%;
   &:hover {
     text-shadow: 0px 0px 3px white;
   }
 }
-
 .fade-in {
   opacity: 0;
   transition: opacity 0.5s ease-in;
@@ -1200,7 +1209,7 @@ input::-webkit-inner-spin-button {
   .cypher_opener {
     left: 0%;
   }
-  .cypher_text {
+  .cypher_text1 {
     bottom: 100%;
   }
   .cypher_container {

@@ -106,7 +106,7 @@ export const Cypher: FC = () => {
               />
             ))}
           </div>
-          <div className="cypher_text" onClick={handleCloseCypher}>
+          <div className="cypher_text1" onClick={handleCloseCypher}>
             закрыть
           </div>
         </div>
