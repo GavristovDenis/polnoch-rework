@@ -34,11 +34,11 @@ export const TrackButtonGif: FC<TrackButtonProps> = ({
     <div className="video_button_container">
       <Link
         to={linkTo}
-        className={`link ${clicked ? "clicked" : ""}`} // Исправлено: добавлен правильный синтаксис для класса
+        className={`link ${clicked ? "clicked" : ""}`}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => {
           setHovered(false);
-          setClicked(false); // Сбрасываем состояние нажатия при уходе мыши
+          setClicked(false);
         }}
         onClick={handleClick}
       >

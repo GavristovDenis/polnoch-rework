@@ -5,7 +5,7 @@ import { useEffect } from "react";
 
 export const Neverland = () => {
   useEffect(() => {
-    window.scrollTo(0, 0); // Прокручиваем страницу вверх
+    window.scrollTo(0, 0);
   }, []);
   return (
     <div className="track_page">

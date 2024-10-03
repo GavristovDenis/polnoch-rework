@@ -9,7 +9,7 @@ export const Maze = () => {
   const navigate = useNavigate();
   const audioRef = useRef(new Audio(climbAudio));
   const audioRefPodval = useRef(new Audio(podvalAudio));
-  const [isEntering, setIsEntering] = useState(false); // Новое состояние для анимации
+  const [isEntering, setIsEntering] = useState(false);
 
   const handleMouseEnter = () => {
     audioRef.current.play();
@@ -17,7 +17,7 @@ export const Maze = () => {
 
   const handleMouseLeave = () => {
     audioRef.current.pause();
-    audioRef.current.currentTime = 0; // Сбросить время воспроизведения
+    audioRef.current.currentTime = 0;
   };
 
   const handleMouseEnter2 = () => {
@@ -26,25 +26,35 @@ export const Maze = () => {
 
   const handleMouseLeave2 = () => {
     audioRefPodval.current.pause();
-    audioRefPodval.current.currentTime = 0; // Сбросить время воспроизведения
+    audioRefPodval.current.currentTime = 0;
   };
 
   const handleEnterClick = () => {
-    setIsEntering(true); // Устанавливаем состояние анимации
+    setIsEntering(true);
     setTimeout(() => {
       setDidEnter(true);
-    }, 1000); // Задержка в миллисекундах, чтобы дождаться завершения анимации
+      setIsEntering(false);
+    }, 1000);
   };
+
   const navigateReader = () => {
-    audioRefPodval.current.pause();
-    audioRefPodval.current.currentTime = 0; // Сбросить время воспроизведения
-    navigate("/reader");
+    setIsEntering(true);
+    setTimeout(() => {
+      audioRefPodval.current.pause();
+      audioRefPodval.current.currentTime = 0;
+      navigate("/reader");
+    }, 1000);
   };
+
   const navigateLadder = () => {
+    setIsEntering(true);
     audioRef.current.pause();
-    audioRef.current.currentTime = 0; // Сбросить время воспроизведения
-    navigate("/bad_ending");
+    audioRef.current.currentTime = 0;
+    setTimeout(() => {
+      navigate("/bad_ending");
+    }, 1000);
   };
+
   useEffect(() => {
     setDidEnter(false);
   }, [setDidEnter]);
@@ -66,7 +76,7 @@ export const Maze = () => {
   }
 
   return (
-    <div className="maze_container">
+    <div className={`maze_container ${isEntering ? "fade-out" : ""}`}>
       <div
         className="maze_text"
         style={{

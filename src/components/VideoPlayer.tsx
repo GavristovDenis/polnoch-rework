@@ -5,7 +5,7 @@ interface VideoPlayerProps {
   id: string;
 }
 export const VideoPlayer: FC<VideoPlayerProps> = ({ id }) => {
-  const playlistId = id; // Замените YOUR_PLAYLIST_ID на реальный ID вашего плейлиста
+  const playlistId = id;
   const opts = {
     width:
       window.screen.width <= 500
