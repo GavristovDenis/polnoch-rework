@@ -64,7 +64,10 @@ export const Light = () => {
         <div className="light_switch" onClick={handleLightSwitch} />
       )}
       {showFirstMessage && !lightOn ? (
-        <div className="light_text">дверь захлопнулась и не поддаётся</div>
+        <div className="light_text">
+          дверь захлопнулась и <br />
+          не поддаётся
+        </div>
       ) : showSecondMessage && !lightOn ? (
         <div className="light_text">
           ничего не видно. нужно как-то включить свет. <br /> где-то здесь
