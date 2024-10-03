@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import stairAudio from "../../../assets/stairsSound.mp3";
 import { useStore } from "../../../store/store";
-
+import Walls from "../../../assets/Walls.jpg";
 export const Labyrynth4 = () => {
   const { setDidEnter } = useStore();
   const [opacity, setOpacity] = useState(0);
@@ -60,7 +60,7 @@ export const Labyrynth4 = () => {
         height: "100vh",
         justifyContent: "center",
         alignItems: "center",
-        backgroundImage: 'url("/src/assets/Walls.jpg")',
+        backgroundImage: `url(${Walls})`,
         backgroundSize: "cover",
         backgroundPosition: "top center",
         opacity: fadeToBlack ? 0 : opacity,

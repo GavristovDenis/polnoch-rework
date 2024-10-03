@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import enterAudio from "../../../assets/stairsSound.mp3";
-
+import Walls from "../../../assets/Blood2.jpg";
 import { useStore } from "../../../store/store";
 
 export const BadLabyrynth2 = () => {
@@ -61,7 +61,7 @@ export const BadLabyrynth2 = () => {
         height: "100vh",
         justifyContent: "center",
         alignItems: "center",
-        backgroundImage: 'url("/src/assets/Blood2.jpg")',
+        backgroundImage: `url(${Walls})`,
         backgroundSize: "cover",
         backgroundPosition: "top center",
         opacity: fadeToBlack ? 0 : opacity,
