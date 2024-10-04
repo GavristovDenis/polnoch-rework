@@ -73,6 +73,7 @@ export const Labyrynth4 = () => {
         backgroundPosition: "top center",
         opacity: fadeToBlack ? 0 : opacity,
         backgroundColor: fadeToBlack ? "black" : "transparent",
+        position: "relative",
       }}
     >
       {showModal ? (

@@ -878,8 +878,10 @@ input::-webkit-inner-spin-button {
 .labyrynth_modal {
   background: rgba(0, 0, 0, 0.5);
   position: absolute;
-  height: 100%;
-  width: 100%;
+  top: 0; /* Добавьте это */
+  left: 0; /* Добавьте это */
+  height: 100vh; /* Измените на 100vh */
+  width: 100vw; /* Измените на 100vw */
   display: flex;
   justify-content: center;
   align-items: center;
