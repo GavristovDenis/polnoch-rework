@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { Loader } from "./components/Loader";
 import { NotFound } from "./pages/NotFound/NotFound";
 import { Reader } from "./pages/Maze/Reader/Reader";
-import { Maze } from "./pages/Maze/Maze";
 import { useStore } from "./store/store";
 import { PrivateCypherRoute } from "./PrivateCypherRoute";
 import { Main } from "./pages/Maze/Main/Main";
@@ -68,7 +67,7 @@ function App() {
             <Route path="/reader" element={<Reader />} />
             <Route path="/cypher" element={<Cypher />} />
             <Route path="/run_away" element={<RunAwayPage />} />
-            <Route path="/maze" element={<Maze />} />
+            {/* <Route path="/maze" element={<Maze />} /> */}
             <Route path="/labyrynth" element={<Labyrynth />} />
             <Route path="/2" element={<Labyrynth2 />} />
             <Route path="/3" element={<Labyrynth3 />} />

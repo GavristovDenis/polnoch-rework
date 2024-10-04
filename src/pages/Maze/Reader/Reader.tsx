@@ -43,7 +43,7 @@ export const Reader = () => {
         backgroundColor: fadeToBlack ? "black" : "transparent",
       }}
     >
-      <div className="reader_text">Ты нашёл дневник</div>
+      <div className="reader_text">ты нашёл дневник</div>
       <div className="reader_buttons_container">
         <a
           style={{ textDecoration: "none", color: "white" }}
@@ -53,14 +53,14 @@ export const Reader = () => {
           onClick={handleClick}
           className="maze_main_button_text"
         >
-          Открыть
+          открыть
         </a>
         <div
           style={{ cursor: "pointer" }}
           className="maze_main_button_text"
           onClick={handleContinue}
         >
-          Пойти дальше
+          пойти дальше
         </div>
 
         <div
@@ -68,7 +68,7 @@ export const Reader = () => {
           className="maze_main_button_text"
           onClick={handleRunAway}
         >
-          Сбежать
+          сбежать
         </div>
       </div>
     </div>
