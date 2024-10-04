@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
-import enterAudio from "../../../assets/ancient_game_dungeon_unlock_1.mp3";
+import enterAudio from "../../../assets/dwellSound.mp3";
 import runAwayAudio from "../../../assets/runAwaySound.mp3";
 import { useStore } from "../../../store/store";
 
