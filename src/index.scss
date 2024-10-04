@@ -14,7 +14,7 @@ body {
   margin: 0;
 }
 video::-webkit-media-controls {
-  display: none !important; // Команда на скрытие элементов управления.
+  display: none !important;
 }
 .icon {
   width: 48px;
@@ -50,6 +50,9 @@ video::-webkit-media-controls {
   }
 }
 .title {
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
   font-size: 64px;
   letter-spacing: 0.5px;
 }
@@ -68,7 +71,6 @@ video::-webkit-media-controls {
   height: 400px;
   border-radius: 50%;
   overflow: hidden;
-  transition: 0.5s;
   position: relative;
   text-align: center;
   vertical-align: middle;
@@ -730,27 +732,40 @@ video::-webkit-media-controls {
   display: none;
 }
 .cypher_container {
-  height: 90vh;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-around;
+  width: 100%;
+  padding: 10px;
+  position: absolute;
+  bottom: 0%;
+}
+.cypher_opener {
+  height: 150px;
+  width: 280px;
+  position: absolute;
+  bottom: 20%;
+  left: 30%;
+  cursor: pointer;
 }
 .pin-code {
   padding: 0;
   margin: 0 auto;
   display: flex;
   justify-content: space-around;
-  width: 40%;
+  width: 80%;
   height: 60px;
 }
 
 .pin-code input {
+  transform: scale(1.15);
+  transition: 0.5s;
   border: none;
   text-align: center;
   width: 48px; /* Фиксированная ширина */
   height: 48px; /* Фиксированная высота */
   font-size: 36px;
-  background-color: #000000;
+  background-color: transparent;
   border-bottom: 4px solid white;
   color: white;
   font-family: "GNUTypewriter";
@@ -760,14 +775,268 @@ video::-webkit-media-controls {
 
 .pin-code input:focus {
   outline: none; /* Убираем стандартное обрамление */
-  width: 50px; /* Фиксированная ширина */
-  height: 50px; /* Фиксированная высота */
+  width: 48px; /* Фиксированная ширина */
+  height: 48px; /* Фиксированная высота */
 }
 
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
+}
+
+.maze_container {
+  transition: opacity 1s ease;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./assets/podval.jpg"); /* Правильный синтаксис */
+  background-size: cover; /* Чтобы изображение заполнило весь контейнер */
+  background-position: center; /* Центрирование изображения */
+}
+
+.not_available_container {
+  transition: opacity 1s ease;
+}
+.reader_text {
+  font-size: 35px;
+  text-decoration: none;
+  color: white;
+  background: rgba(0, 0, 0, 0.1);
+  display: flex;
+  width: 50%;
+  border-radius: 100px;
+  justify-content: center;
+  text-align: center;
+}
+.reader_buttons_container {
+  position: absolute;
+  display: flex;
+  width: 65%;
+  bottom: 25%;
+  background: rgba(0, 0, 0, 0.1);
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 30px;
+  border-radius: 100px;
+}
+.maze_main_container {
+  transition: opacity 3s ease, background-color 3s ease;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./assets/MazeCity.jpg");
+  background-size: cover;
+  background-position: top center;
+}
+
+.maze_main_buttons_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  bottom: 20%;
+  height: 130px;
+  justify-content: space-around;
+  font-size: 30px;
+  width: 50%;
+  border-radius: 100px;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.maze_main_button_text {
+  cursor: pointer;
+}
+.maze_main_button_text_open {
+  cursor: pointer;
+  margin-right: 9%;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+
+.maze_main_button_text:hover {
+  text-shadow: 0px 0px 3px white;
+}
+
+.end_main_buttons_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  bottom: 20%;
+  height: 130px;
+  justify-content: space-around;
+  font-size: 30px;
+  width: 50%;
+  border-radius: 100px;
+}
+
+.labyrynth_modal {
+  background: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0; // Слой под инпутами и кнопкой
+  height: 100vh; /* Измените на 100vh */
+  width: 100vw; /* Измените на 100vw */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.labyrynth_card {
+  height: 350px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 3px black;
+}
+
+.reader_main_container {
+  transition: opacity 3s ease, background-color 3s ease; /* Плавный переход для opacity и background-color */
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./assets/Handbook.jpg");
+  background-size: cover;
+  background-position: top center; /* Устанавливаем позицию фона на верхний центр */
+}
+
+.run_away_page {
+  transition: opacity 3s ease, background-color 3s ease; /* Плавный переход для opacity и background-color */
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-position: top center; /* Устанавливаем позицию фона на верхний центр */
+}
+
+.cypher_bg {
+  transition: opacity 3s ease, background-color 3s ease; /* Плавный переход для opacity и background-color */
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./assets/Pom.jpg");
+  background-size: cover;
+  background-position: center; /* Устанавливаем позицию фона на верхний центр */
+}
+
+.cypher_text {
+  font-size: 30px;
+  cursor: pointer;
+  font-size: 30px;
+  position: absolute;
+  bottom: 20%;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+.cypher_text1 {
+  font-size: 30px;
+  cursor: pointer;
+  font-size: 30px;
+  position: absolute;
+  bottom: 150%;
+
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+.fade-in {
+  opacity: 0;
+  transition: opacity 0.5s ease-in;
+}
+
+.light_switch {
+  cursor: pointer;
+  position: absolute;
+  top: 22%;
+  right: 33%;
+  height: 115px;
+  width: 115px;
+}
+.light_text {
+  font-size: 30px;
+  text-align: center;
+}
+
+.labyrynth_buttons {
+  font-size: 30px;
+}
+.labyrynth_back_button {
+  position: absolute;
+  bottom: 10%;
+  right: 47%;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+.labyrynth_forward_button {
+  position: absolute;
+  top: 10%;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+.labyrynth_left_button {
+  position: absolute;
+  left: 10%;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+.labyrynth_right_button {
+  position: absolute;
+  right: 10%;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+
+.gameover_text {
+  font-size: 25px;
+  text-align: center;
+}
+
+.gameover_press_me {
+  font-size: 25px;
+  text-align: center;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+
+.try_again_text {
+  font-size: 25px;
+  text-align: center;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+
+.end_main_container {
+  transition: opacity 3s ease, background-color 3s ease;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./assets/end.gif");
+  background-size: cover;
+  background-position: top center;
 }
 
 @keyframes grain {
@@ -834,8 +1103,6 @@ input::-webkit-inner-spin-button {
       -1px -1px 0 rgba(255, 0, 0, 0.8);
     transform: translate(1px, -1px);
   }
-
-  // Добавьте дополнительные ключевые кадры для более сложного эффекта
 }
 
 .not_available_container {
@@ -960,6 +1227,50 @@ input::-webkit-inner-spin-button {
 }
 
 @media (max-width: 500px) {
+  .reader_text {
+    width: 90%;
+  }
+  .pin-code {
+    width: 100%;
+  }
+  .cypher_opener {
+    left: 0%;
+  }
+  .cypher_text1 {
+    bottom: 150%;
+  }
+  .cypher_container {
+    bottom: 0%;
+  }
+  .reader_buttons_container {
+    flex-direction: column;
+    align-items: center;
+    bottom: 15%;
+    height: 20%;
+    border-radius: 50px;
+  }
+  .light_text {
+    font-size: 20px;
+  }
+
+  .pin-code input {
+    width: 25px;
+  }
+  .pin-code input:focus {
+    width: 25px;
+  }
+  .light_switch {
+    height: 150px;
+    width: 150px;
+    right: 13%;
+    top: 20%;
+  }
+  .labyrynth_back_button {
+    right: 40%;
+  }
+  .maze_main_button_text_open {
+    margin-right: 0%;
+  }
   .layers::before,
   .layers::after {
     content: attr(data-text);

@@ -4,7 +4,7 @@ import mistakeGif from "../../assets/mistake.gif";
 import { useEffect } from "react";
 export const Mistake = () => {
   useEffect(() => {
-    window.scrollTo(0, 0); // Прокручиваем страницу вверх
+    window.scrollTo(0, 0);
   }, []);
   return (
     <div className="track_page">
