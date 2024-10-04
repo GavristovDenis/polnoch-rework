@@ -878,8 +878,11 @@ input::-webkit-inner-spin-button {
 .labyrynth_modal {
   background: rgba(0, 0, 0, 0.5);
   position: absolute;
-  top: 0; /* Добавьте это */
-  left: 0; /* Добавьте это */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0; // Слой под инпутами и кнопкой
   height: 100vh; /* Измените на 100vh */
   width: 100vw; /* Измените на 100vw */
   display: flex;
