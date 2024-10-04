@@ -1,15 +1,18 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import stairAudio from "../../../assets/stairsSound.mp3";
+import pickUpSound from "../../../assets/pickUpSound.mp3";
 import { useStore } from "../../../store/store";
 import Walls from "../../../assets/Walls.jpg";
+import Card from "../../../assets/Brosist jp .jpg";
 export const Labyrynth4 = () => {
   const { setDidEnter } = useStore();
   const [opacity, setOpacity] = useState(0);
   const [fadeToBlack, setFadeToBlack] = useState(false);
   const navigate = useNavigate();
   const audioRef = useRef(new Audio(stairAudio));
-
+  const audioRefPickUp = useRef(new Audio(pickUpSound));
+  const [showModal, setShowModal] = useState(false);
   const handleGoLeft = () => {
     audioRef.current.play();
     setFadeToBlack(true);
@@ -51,7 +54,12 @@ export const Labyrynth4 = () => {
 
     return () => clearTimeout(timer);
   }, []);
-
+  useEffect(() => {
+    setTimeout(() => {
+      audioRefPickUp.current.play();
+      setShowModal(true);
+    }, 2000);
+  }, []);
   return (
     <div
       style={{
@@ -67,20 +75,31 @@ export const Labyrynth4 = () => {
         backgroundColor: fadeToBlack ? "black" : "transparent",
       }}
     >
-      <div className="labyrynth_buttons">
-        <div className="labyrynth_back_button" onClick={handleGoBack}>
-          назад
+      {showModal ? (
+        <div className="labyrynth_modal" onClick={() => setShowModal(false)}>
+          <img src={Card} className="labyrynth_card" />
+          <br />
+          <div style={{ textAlign: "center", fontSize: "25px" }}>
+            карточка? <br />
+            мне кажется, я на правильном пути
+          </div>
         </div>
-        <div className="labyrynth_forward_button" onClick={handleGoForward}>
-          вперёд
+      ) : (
+        <div className="labyrynth_buttons">
+          <div className="labyrynth_back_button" onClick={handleGoBack}>
+            назад
+          </div>
+          <div className="labyrynth_forward_button" onClick={handleGoForward}>
+            вперёд
+          </div>
+          <div className="labyrynth_left_button" onClick={handleGoLeft}>
+            налево
+          </div>
+          <div className="labyrynth_right_button" onClick={handleGoRight}>
+            направо
+          </div>
         </div>
-        <div className="labyrynth_left_button" onClick={handleGoLeft}>
-          налево
-        </div>
-        <div className="labyrynth_right_button" onClick={handleGoRight}>
-          направо
-        </div>
-      </div>
+      )}
     </div>
   );
 };
