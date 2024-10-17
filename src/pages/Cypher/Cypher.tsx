@@ -17,19 +17,28 @@ export const Cypher: FC = () => {
   const audioRefCypher = useRef(new Audio(cypherOpenAudio));
   const audioRefCypherClose = useRef(new Audio(cypherCloseAudio));
   const audioRefWalking = useRef(new Audio(walkingAudio));
+
   const handleChange = (index: number, value: string) => {
     const newValues = [...cypherValue];
     newValues[index] = value.toLowerCase();
     setCypherValue(newValues);
+
+    // Если введен один символ, перемещаем фокус на следующий инпут
+    if (value.length === 1 && index < inputRefs.current.length - 1) {
+      inputRefs.current[index + 1]?.focus();
+    }
   };
+
   const handleOpenCypher = () => {
     audioRefCypher.current.play();
     setCypherOpen(true);
   };
+
   const handleCloseCypher = () => {
     audioRefCypherClose.current.play();
     setCypherOpen(false);
   };
+
   const handleGoAway = () => {
     audioRefWalking.current.play();
     setFadeToBlack(true);
@@ -63,9 +72,10 @@ export const Cypher: FC = () => {
       } else {
         audioRefCypherClose.current.play();
         setCypherValue(["", "", "", ""]);
+        inputRefs.current[0]?.focus();
       }
     }
-  }, [cypherValue, setPassedCypher, navigate, setCypherValue]);
+  }, [cypherValue, setPassedCypher, navigate]);
 
   return (
     <div
@@ -73,12 +83,11 @@ export const Cypher: FC = () => {
       style={{
         opacity: fadeToBlack ? 0 : opacity,
         backgroundColor: fadeToBlack ? "black" : "transparent",
-        position: "relative", // Позволяет позиционировать дочерние элементы относительно этого контейнера
+        position: "relative",
       }}
     >
       <audio ref={audioRef} src={cypherAudio} />
 
-      {/* Затемняющий слой */}
       {cypherOpen && (
         <div
           className="overlay"
@@ -88,8 +97,8 @@ export const Cypher: FC = () => {
             left: 0,
             right: 0,
             bottom: 0,
-            backgroundColor: "rgba(0, 0, 0, 0.5)", // Полупрозрачный черный цвет
-            zIndex: 0, // Слой под инпутами и кнопкой
+            backgroundColor: "rgba(0, 0, 0, 0.5)",
+            zIndex: 0,
           }}
         />
       )}
@@ -105,7 +114,7 @@ export const Cypher: FC = () => {
                 className="pin_input"
                 key={index}
                 maxLength={1}
-                value={value.toLowerCase()}
+                value={value}
                 onChange={(e) => handleChange(index, e.target.value)}
                 ref={(el) => (inputRefs.current[index] = el)}
               />

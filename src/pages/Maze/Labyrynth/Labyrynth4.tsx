@@ -12,7 +12,7 @@ export const Labyrynth4 = () => {
   const navigate = useNavigate();
   const audioRef = useRef(new Audio(stairAudio));
   const audioRefPickUp = useRef(new Audio(pickUpSound));
-  const [showModal, setShowModal] = useState(false);
+  const [showModal, setShowModal] = useState(true);
   const handleGoLeft = () => {
     audioRef.current.play();
     setFadeToBlack(true);
@@ -55,10 +55,8 @@ export const Labyrynth4 = () => {
     return () => clearTimeout(timer);
   }, []);
   useEffect(() => {
-    setTimeout(() => {
-      audioRefPickUp.current.play();
-      setShowModal(true);
-    }, 1000);
+    audioRefPickUp.current.play();
+    setShowModal(true);
   }, []);
   return (
     <div
@@ -77,12 +75,20 @@ export const Labyrynth4 = () => {
       }}
     >
       {showModal ? (
-        <div className="labyrynth_modal" onClick={() => setShowModal(false)}>
+        <div className="labyrynth_modal">
           <img src={Card} className="labyrynth_card" />
           <br />
           <div style={{ textAlign: "center", fontSize: "25px" }}>
             карточка? <br />
-            мне кажется, я на правильном пути
+            кажется, ты на правильном пути
+          </div>
+          <br />
+          <br />
+          <div
+            className="maze_modal_close_button"
+            onClick={() => setShowModal(false)}
+          >
+            Закрыть
           </div>
         </div>
       ) : (

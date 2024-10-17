@@ -73,7 +73,7 @@ export const Labyrynth7 = () => {
       }}
     >
       {showText ? (
-        <div className="gameover_text">кажется, я чувствую поток ветра</div>
+        <div className="gameover_text">ты чувствуешь поток ветра</div>
       ) : (
         <div className="labyrynth_buttons">
           <div className="labyrynth_back_button" onClick={handleGoBack}>

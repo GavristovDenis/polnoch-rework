@@ -9,19 +9,23 @@ const VideoBackground = () => {
         Your browser does not support the video tag.
       </video>
       <div className="content">
-        <a
-          href="https://band.link/plnch"
-          target="blank"
-          className="title"
-          onClick={() => navigate("/")}
-        >
-          <span className="maze_main_button_text">ты решил сбежать</span>
-        </a>
+        <div className="title">
+          <span>ты решил сбежать</span>
+        </div>
         <div className="sub_title">
           последнее, что ты помнишь - как тебя ослепило яркой вспышкой.
           <br /> жизнь продолжается, но туманные воспоминания о загадочном месте
           не дают тебе покоя
         </div>
+        <a
+          target="blank"
+          href="https://band.link/plnch"
+          className="maze_run_button_text"
+          onClick={() => navigate("/")}
+          style={{ marginTop: "10%" }}
+        >
+          слушать альбом
+        </a>
       </div>
     </div>
   );

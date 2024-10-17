@@ -52,9 +52,11 @@ video::-webkit-media-controls {
 .title {
   text-decoration: none;
   color: white;
-  cursor: pointer;
   font-size: 64px;
   letter-spacing: 0.5px;
+}
+
+.maze_run_button_text {
 }
 .sub_title {
   font-size: 24px;
@@ -847,8 +849,20 @@ input::-webkit-inner-spin-button {
   background-color: rgba(0, 0, 0, 0.05);
 }
 
+.maze_run_button_text {
+  font-size: 45px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #fff;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+
 .maze_main_button_text {
   cursor: pointer;
+  text-decoration: none;
+  color: #fff;
 }
 .maze_main_button_text_open {
   cursor: pointer;
@@ -1005,6 +1019,14 @@ input::-webkit-inner-spin-button {
   }
 }
 
+.maze_modal_close_button {
+  font-size: 25px;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+
 .gameover_text {
   font-size: 25px;
   text-align: center;
@@ -1153,6 +1175,9 @@ input::-webkit-inner-spin-button {
 }
 
 @media (max-width: 768px) {
+  .maze_main_buttons_container {
+    width: 90%;
+  }
   .track_page_video {
     height: 250px;
     width: 250px;
@@ -1230,6 +1255,9 @@ input::-webkit-inner-spin-button {
   .reader_text {
     width: 90%;
   }
+  .maze_run_button_text {
+    font-size: 36px;
+  }
   .pin-code {
     width: 100%;
   }
@@ -1248,6 +1276,7 @@ input::-webkit-inner-spin-button {
     bottom: 15%;
     height: 20%;
     border-radius: 50px;
+    width: 85%;
   }
   .light_text {
     font-size: 20px;

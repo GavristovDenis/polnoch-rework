@@ -50,6 +50,7 @@ export const Main = () => {
         <div className="maze_main_button_text" onClick={handleEnter}>
           войти
         </div>
+
         <div className="maze_main_button_text" onClick={handleRun}>
           сбежать
         </div>
