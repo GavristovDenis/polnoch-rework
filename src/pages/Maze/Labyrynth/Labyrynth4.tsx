@@ -88,7 +88,7 @@ export const Labyrynth4 = () => {
             className="maze_modal_close_button"
             onClick={() => setShowModal(false)}
           >
-            Закрыть
+            закрыть
           </div>
         </div>
       ) : (
