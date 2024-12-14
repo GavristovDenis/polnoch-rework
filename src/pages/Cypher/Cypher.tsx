@@ -10,6 +10,7 @@ export const Cypher: FC = () => {
   const [opacity, setOpacity] = useState(0);
   const [fadeToBlack, setFadeToBlack] = useState(false);
   const [cypherOpen, setCypherOpen] = useState(false);
+
   const { setPassedCypher } = useStore();
   const navigate = useNavigate();
   const audioRef = useRef<HTMLAudioElement | null>(null);
