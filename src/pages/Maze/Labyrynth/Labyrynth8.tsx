@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import stairAudio from "../../../assets/stairsSound.mp3";
 import { useStore } from "../../../store/store";
-import Walls from "../../../assets/Walls.jpg";
+import Walls from "../../../assets/BeautyPath1.jpg";
 export const Labyrynth8 = () => {
   const { setDidEnter } = useStore();
   const [opacity, setOpacity] = useState(0);
@@ -33,7 +33,7 @@ export const Labyrynth8 = () => {
     setDidEnter(true);
     setFadeToBlack(true);
     setTimeout(() => {
-      navigate("/21");
+      navigate("/11");
     }, 3000);
   };
   const handleGoBack = () => {

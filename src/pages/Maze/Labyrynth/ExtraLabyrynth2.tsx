@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import stairAudio from "../../../assets/stairsSound.mp3";
 import { useStore } from "../../../store/store";
-
+import Walls from "../../../assets/BeautyPath3.jpg";
 export const ExtraLabyrynth2 = () => {
   const { setDidEnter } = useStore();
   const [opacity, setOpacity] = useState(0);
@@ -15,32 +15,7 @@ export const ExtraLabyrynth2 = () => {
     setFadeToBlack(true);
     setDidEnter(true);
     setTimeout(() => {
-      navigate("/21");
-    }, 3000);
-  };
-
-  const handleGoRight = () => {
-    audioRef.current.play();
-    setDidEnter(true);
-    setFadeToBlack(true);
-    setTimeout(() => {
-      navigate("/21");
-    }, 3000);
-  };
-  const handleGoForward = () => {
-    audioRef.current.play();
-    setDidEnter(true);
-    setFadeToBlack(true);
-    setTimeout(() => {
-      navigate("/21");
-    }, 3000);
-  };
-  const handleGoBack = () => {
-    audioRef.current.play();
-    setDidEnter(true);
-    setFadeToBlack(true);
-    setTimeout(() => {
-      navigate("/12");
+      navigate("/beauty");
     }, 3000);
   };
 
@@ -60,7 +35,7 @@ export const ExtraLabyrynth2 = () => {
         height: "100vh",
         justifyContent: "center",
         alignItems: "center",
-        backgroundImage: 'url("/src/assets/Walls.jpg")',
+        backgroundImage: `url(${Walls})`,
         backgroundSize: "cover",
         backgroundPosition: "top center",
         opacity: fadeToBlack ? 0 : opacity,
@@ -68,17 +43,8 @@ export const ExtraLabyrynth2 = () => {
       }}
     >
       <div className="labyrynth_buttons">
-        <div className="labyrynth_back_button" onClick={handleGoBack}>
-          назад
-        </div>
-        <div className="labyrynth_forward_button" onClick={handleGoForward}>
-          вперёд
-        </div>
         <div className="labyrynth_left_button" onClick={handleGoLeft}>
           налево
-        </div>
-        <div className="labyrynth_right_button" onClick={handleGoRight}>
-          направо
         </div>
       </div>
     </div>

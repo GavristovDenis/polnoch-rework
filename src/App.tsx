@@ -19,21 +19,14 @@ import { Labyrynth6 } from "./pages/Maze/Labyrynth/Labyrynth6";
 import { Labyrynth7 } from "./pages/Maze/Labyrynth/Labyrynth7";
 import { Labyrynth8 } from "./pages/Maze/Labyrynth/Labyrynth8";
 import { Labyrynth9 } from "./pages/Maze/Labyrynth/Labyrynth9";
+import { ExtraLabyrynth1 } from "./pages/Maze/Labyrynth/ExtraLabyrynth1";
 import { ExtraLabyrynth2 } from "./pages/Maze/Labyrynth/ExtraLabyrynth2";
-import { ExtraLabyrynth3 } from "./pages/Maze/Labyrynth/ExtraLabyrynth3";
-import { ExtraLabyrynth4 } from "./pages/Maze/Labyrynth/ExtraLabyrynth4";
-import { ExtraLabyrynth5 } from "./pages/Maze/Labyrynth/ExtraLabyrynth5";
-import { ExtraLabyrynth6 } from "./pages/Maze/Labyrynth/ExtraLabyrynth6";
-import { ExtraLabyrynth7 } from "./pages/Maze/Labyrynth/ExtraLabyrynth7";
-import { ExtraLabyrynth8 } from "./pages/Maze/Labyrynth/ExtraLabyrynth8";
-import { ExtraLabyrynth9 } from "./pages/Maze/Labyrynth/ExtraLabyrynth9";
-import { ExtraLabyrynth10 } from "./pages/Maze/Labyrynth/ExtraLabyrynth10";
 import { BadLabyrynth1 } from "./pages/Maze/Labyrynth/BadLabyrynth1";
 import { BadLabyrynth2 } from "./pages/Maze/Labyrynth/BadLabyrynth2";
 import { BadLabyrynth3 } from "./pages/Maze/Labyrynth/BadLabyrynth3";
 import { End } from "./pages/End/End";
 import { ExtraEnd } from "./pages/Maze/ExtraEnd/ExtraEnd";
-
+import { Beauty } from "./pages/Maze/Beauty/Beauty";
 function App() {
   const { pathname } = useLocation();
   const [isLoading, setIsLoading] = useState(true);
@@ -77,18 +70,12 @@ function App() {
             <Route path="/7" element={<Labyrynth7 />} />
             <Route path="/8" element={<Labyrynth8 />} />
             <Route path="/9" element={<Labyrynth9 />} />
-            <Route path="/11" element={<ExtraLabyrynth2 />} />
-            <Route path="/12" element={<ExtraLabyrynth3 />} />
-            <Route path="/13" element={<ExtraLabyrynth4 />} />
-            <Route path="/14" element={<ExtraLabyrynth5 />} />
-            <Route path="/15" element={<ExtraLabyrynth6 />} />
-            <Route path="/16" element={<ExtraLabyrynth7 />} />
-            <Route path="/17" element={<ExtraLabyrynth8 />} />
-            <Route path="/18" element={<ExtraLabyrynth9 />} />
-            <Route path="/19" element={<ExtraLabyrynth10 />} />
+            <Route path="/11" element={<ExtraLabyrynth1 />} />
+            <Route path="/12" element={<ExtraLabyrynth2 />} />
             <Route path="/21" element={<BadLabyrynth1 />} />
             <Route path="/22" element={<BadLabyrynth2 />} />
             <Route path="/23" element={<BadLabyrynth3 />} />
+            <Route path="/beauty" element={<Beauty />} />
             <Route path="/extra_end" element={<ExtraEnd />} />
             <Route path="/end" element={<End />} />
           </Route>
