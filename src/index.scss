@@ -1165,16 +1165,76 @@ input::-webkit-inner-spin-button {
   animation: animloader 1s linear infinite;
 }
 .beauty_main_container {
-  transition: opacity 3s ease, background-color 3s ease;
+  transition: opacity 1s, background-color 1s;
   display: flex;
   height: 100vh;
   justify-content: center;
-  align-items: center;
-  background-image: url("./assets/MazeCity.jpg");
+  align-items: flex-end;
+  background-image: url("/src/assets/BeautyCalm.jpg");
   background-size: cover;
-  background-position: top center;
+  background-position: center center;
+  opacity: 1;
+  background-color: transparent;
+}
+.message_container {
+  width: 80%;
+  cursor: pointer;
+}
+.message_back_button {
+  margin-bottom: 50px;
+  font-size: 18px;
+  position: absolute;
+  left: 5%;
+  bottom: 15px;
+  font-size: 50px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+.message_box {
+  display: flex;
+  height: 80px;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  margin-bottom: 50px;
+  border-radius: 15px;
+  border: 1px solid slategrey;
+  justify-content: flex-start;
+  font-size: 18px;
+  white-space: break-spaces;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+}
+.message_speaker {
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 130px;
+  border-radius: 5px 5px 0px 0px;
+  display: flex;
+  justify-content: center;
+  margin-left: 15px;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
 }
 
+.message_selector {
+  position: absolute;
+  display: flex;
+  width: 65%;
+  height: 200px;
+  bottom: 35%;
+  background: rgba(0, 0, 0, 0.5);
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 30px;
+  border-radius: 50px;
+}
 @keyframes animloader {
   0% {
     box-shadow: -72px 0 #ce0000 inset;
@@ -1187,6 +1247,12 @@ input::-webkit-inner-spin-button {
 @media (max-width: 768px) {
   .maze_main_buttons_container {
     width: 90%;
+  }
+  .message_box {
+    font-size: 11px;
+  }
+  .message_speaker {
+    width: 90px;
   }
   .track_page_video {
     height: 250px;
