@@ -27,6 +27,7 @@ import { BadLabyrynth3 } from "./pages/Maze/Labyrynth/BadLabyrynth3";
 import { End } from "./pages/End/End";
 import { ExtraEnd } from "./pages/Maze/ExtraEnd/ExtraEnd";
 import { Beauty } from "./pages/Maze/Beauty/Beauty";
+import { GameOver } from "./pages/Maze/Beauty/GameOver";
 function App() {
   const { pathname } = useLocation();
   const [isLoading, setIsLoading] = useState(true);
@@ -71,16 +72,15 @@ function App() {
             <Route path="/8" element={<Labyrynth8 />} />
             <Route path="/9" element={<Labyrynth9 />} />
             <Route path="/11" element={<ExtraLabyrynth1 />} />
-
             <Route path="/21" element={<BadLabyrynth1 />} />
             <Route path="/22" element={<BadLabyrynth2 />} />
             <Route path="/23" element={<BadLabyrynth3 />} />
-
             <Route path="/extra_end" element={<ExtraEnd />} />
             <Route path="/end" element={<End />} />
           </Route>
           <Route path="/12" element={<ExtraLabyrynth2 />} />
           <Route path="/beauty" element={<Beauty />} />
+          <Route path="/game_over" element={<GameOver />} />
           {/* <Route path="/neverland" element={<Neverland />} />
           <Route path="/mistake" element={<Mistake />} />
           <Route path="/consequences" element={<Consequences />} />

@@ -1235,6 +1235,19 @@ input::-webkit-inner-spin-button {
   font-size: 30px;
   border-radius: 50px;
 }
+.game_over_message {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.game_over_text {
+  font-size: 25px;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
 @keyframes animloader {
   0% {
     box-shadow: -72px 0 #ce0000 inset;
@@ -1513,5 +1526,17 @@ input::-webkit-inner-spin-button {
   }
   .hero {
     font-size: 25px;
+  }
+  .message_back_button {
+    left: 2%;
+  }
+  .message_box {
+    height: 100px;
+  }
+  .message_selector {
+    width: 95%;
+    height: 230px;
+    font-size: 23px;
+    text-align: center;
   }
 }
