@@ -67,7 +67,7 @@ export const ExtraLabyrynth1 = () => {
         </div>
       ) : showText === 2 ? (
         <div className="labyrynth_modal">
-          <img src={Card} className="labyrynth_card" />
+          <img src={Card} className="dlc_card" />
           <br />
           <br />
           <br />
