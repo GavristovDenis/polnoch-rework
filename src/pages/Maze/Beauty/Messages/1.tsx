@@ -1,7 +1,6 @@
 import { FC } from "react";
-interface MessageBoxProps {
-  setDialogueStage: React.Dispatch<React.SetStateAction<number>>;
-}
+import { MessageBoxProps } from "../../../../types/MessageBox";
+
 export const One: FC<MessageBoxProps> = ({ setDialogueStage }) => {
   return (
     <div

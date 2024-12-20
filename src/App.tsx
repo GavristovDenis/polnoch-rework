@@ -28,6 +28,8 @@ import { End } from "./pages/End/End";
 import { ExtraEnd } from "./pages/Maze/ExtraEnd/ExtraEnd";
 import { Beauty } from "./pages/Maze/Beauty/Beauty";
 import { GameOver } from "./pages/Maze/Beauty/GameOver";
+import { DlcEnd } from "./pages/Maze/Beauty/Selectors/DlcEnd";
+import { EndVideo } from "./pages/Maze/Beauty/EndVideo";
 function App() {
   const { pathname } = useLocation();
   const [isLoading, setIsLoading] = useState(true);
@@ -81,6 +83,8 @@ function App() {
           <Route path="/12" element={<ExtraLabyrynth2 />} />
           <Route path="/beauty" element={<Beauty />} />
           <Route path="/game_over" element={<GameOver />} />
+          <Route path="/dlc_end" element={<DlcEnd />} />
+          <Route path="/dlc_video" element={<EndVideo />} />
           {/* <Route path="/neverland" element={<Neverland />} />
           <Route path="/mistake" element={<Mistake />} />
           <Route path="/consequences" element={<Consequences />} />

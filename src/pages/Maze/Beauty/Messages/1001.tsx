@@ -1,9 +1,10 @@
 import { FC, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-interface MessageBoxProps {
-  setFadeToBlack: React.Dispatch<React.SetStateAction<boolean>>;
-}
-export const ThousandOne: FC<MessageBoxProps> = ({ setFadeToBlack }) => {
+import { MessageBoxPropsFadeToBlack } from "../../../../types/MessageBox";
+
+export const ThousandOne: FC<MessageBoxPropsFadeToBlack> = ({
+  setFadeToBlack,
+}) => {
   const navigate = useNavigate();
   useEffect(() => {
     setTimeout(() => {
@@ -11,7 +12,7 @@ export const ThousandOne: FC<MessageBoxProps> = ({ setFadeToBlack }) => {
     }, 1000);
     setTimeout(() => {
       navigate("/game_over");
-    }, 3000);
+    }, 5000);
   }, []);
   return <> </>;
 };

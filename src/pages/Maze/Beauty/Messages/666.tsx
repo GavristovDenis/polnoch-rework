@@ -1,8 +1,13 @@
-import { FC } from "react";
-interface MessageBoxProps {
-  setDialogueStage: React.Dispatch<React.SetStateAction<number>>;
-}
-export const SixSixSix: FC<MessageBoxProps> = ({ setDialogueStage }) => {
+import { FC, useEffect } from "react";
+import { MessageBoxPropsPause } from "../../../../types/MessageBox";
+
+export const SixSixSix: FC<MessageBoxPropsPause> = ({
+  setDialogueStage,
+  handlePause,
+}) => {
+  useEffect(() => {
+    handlePause();
+  }, []);
   return (
     <>
       <div

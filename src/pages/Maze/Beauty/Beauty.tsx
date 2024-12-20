@@ -1,5 +1,4 @@
 import { useState, useEffect, useRef } from "react";
-import { useNavigate } from "react-router-dom";
 import { One } from "./Messages/1";
 import BeautyCalm from "../../../assets/BeautyCalm.jpg";
 import BeautyThink from "../../../assets/BeautyThink.jpg";
@@ -7,6 +6,7 @@ import BeautyAngry from "../../../assets/BeautyAngry.jpg";
 import BeautyDeath from "../../../assets/BeautyDeath.jpg";
 import BeautyDeathClose from "../../../assets/BeautyDeathClose.jpg";
 import BeautySurprise from "../../../assets/BeautySurprise.jpg";
+import BeautyDoorOpen from "../../../assets/BeautyDoorOpen.jpg";
 import { Two } from "./Messages/2";
 import { Three } from "./Messages/3";
 import { Four } from "./Messages/4";
@@ -49,11 +49,31 @@ import { ThirtyFour } from "./Messages/34";
 import { ThirtyFive } from "./Messages/35";
 import { ThirtySix } from "./Selectors/36";
 import { ThirtySeven } from "./Messages/37";
+import { ThirtyEight } from "./Selectors/38";
+import { ThirtyNine } from "./Messages/39";
+import { Forty } from "./Messages/40";
+import { FortyOne } from "./Messages/41";
+import { SixSevenZero } from "./Messages/670";
+import ReactAudioPlayer from "react-audio-player";
+import MainTheme from "../../../assets/main theme dlc1.mp3";
+import StartSound from "../../../assets/start.mp3";
 export const Beauty = () => {
   const [opacity, setOpacity] = useState(0);
   const [fadeToBlack, setFadeToBlack] = useState(false);
   const [dialogueStage, setDialogueStage] = useState(0);
-  const navigate = useNavigate();
+
+  const audioPlayerRef = useRef<ReactAudioPlayer>(null);
+  const startSoundRef = useRef(new Audio(StartSound));
+  const handleEnded = () => {
+    if (audioPlayerRef.current && audioPlayerRef.current.audioEl.current) {
+      audioPlayerRef.current.audioEl.current.play();
+    }
+  };
+  const handlePause = () => {
+    if (audioPlayerRef.current && audioPlayerRef.current.audioEl.current) {
+      audioPlayerRef.current.audioEl.current.pause();
+    }
+  };
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const images = [
     BeautyCalm,
@@ -62,6 +82,7 @@ export const Beauty = () => {
     BeautyDeath,
     BeautyDeathClose,
     BeautySurprise,
+    BeautyDoorOpen,
   ];
   useEffect(() => {
     images.forEach((src) => {
@@ -71,20 +92,23 @@ export const Beauty = () => {
   }, [images]);
 
   useEffect(() => {
+    startSoundRef.current.play();
+
     const timer = setTimeout(() => {
       setOpacity(1);
     }, 100);
 
     setTimeout(() => {
       setDialogueStage(1);
-    }, 2000);
+      audioPlayerRef.current?.audioEl.current?.play();
+    }, 5000);
     return () => clearTimeout(timer);
   }, []);
   console.log(dialogueStage);
   return (
     <div
       style={{
-        transition: "opacity 1s ease, background-color 1s ease",
+        transition: "opacity 2s ease, background-color 1s ease",
         display: "flex",
         height: "100vh",
         justifyContent: "center",
@@ -116,7 +140,8 @@ export const Beauty = () => {
               dialogueStage === 667 ||
               dialogueStage === 668 ||
               dialogueStage === 669 ||
-              dialogueStage === 35
+              dialogueStage === 35 ||
+              dialogueStage === 700
             ? `url(${BeautyAngry})`
             : dialogueStage === 9 ||
               dialogueStage === 10 ||
@@ -128,12 +153,17 @@ export const Beauty = () => {
               dialogueStage === 30 ||
               dialogueStage === 31 ||
               dialogueStage === 32 ||
-              dialogueStage === 33
+              dialogueStage === 33 ||
+              dialogueStage === 37 ||
+              dialogueStage === 38 ||
+              dialogueStage === 39
             ? `url(${BeautySurprise})`
             : dialogueStage === 1000
             ? `url(${BeautyDeath})`
             : dialogueStage === 1001
             ? `url(${BeautyDeathClose})`
+            : dialogueStage === 40 || dialogueStage === 41
+            ? `url(${BeautyDoorOpen})`
             : `url(${BeautyCalm})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
@@ -141,6 +171,14 @@ export const Beauty = () => {
         backgroundColor: fadeToBlack ? "black" : "transparent",
       }}
     >
+      <ReactAudioPlayer
+        ref={audioPlayerRef}
+        src={MainTheme}
+        controls
+        controlsList="nodownload"
+        style={{ display: "none" }}
+        onEnded={handleEnded}
+      />
       {dialogueStage === 1 ? (
         <One setDialogueStage={setDialogueStage} />
       ) : dialogueStage === 2 ? (
@@ -215,14 +253,36 @@ export const Beauty = () => {
         <ThirtySix setDialogueStage={setDialogueStage} />
       ) : dialogueStage === 37 ? (
         <ThirtySeven setDialogueStage={setDialogueStage} />
+      ) : dialogueStage === 38 ? (
+        <ThirtyEight setDialogueStage={setDialogueStage} />
+      ) : dialogueStage === 39 ? (
+        <ThirtyNine setDialogueStage={setDialogueStage} />
+      ) : dialogueStage === 40 ? (
+        <Forty setDialogueStage={setDialogueStage} handlePause={handlePause} />
+      ) : dialogueStage === 41 ? (
+        <FortyOne setFadeToBlack={setFadeToBlack} />
       ) : dialogueStage === 668 ? (
-        <SixSixEight setDialogueStage={setDialogueStage} />
+        <SixSixEight
+          setDialogueStage={setDialogueStage}
+          handlePause={handlePause}
+        />
       ) : dialogueStage === 666 ? (
-        <SixSixSix setDialogueStage={setDialogueStage} />
+        <SixSixSix
+          setDialogueStage={setDialogueStage}
+          handlePause={handlePause}
+        />
       ) : dialogueStage === 667 ? (
         <SixSixSeven setDialogueStage={setDialogueStage} />
       ) : dialogueStage === 669 ? (
-        <SixSixNine setDialogueStage={setDialogueStage} />
+        <SixSixNine
+          setDialogueStage={setDialogueStage}
+          handlePause={handlePause}
+        />
+      ) : dialogueStage === 670 ? (
+        <SixSevenZero
+          setDialogueStage={setDialogueStage}
+          handlePause={handlePause}
+        />
       ) : dialogueStage === 1000 ? (
         <Thousand setDialogueStage={setDialogueStage} />
       ) : dialogueStage === 1001 ? (

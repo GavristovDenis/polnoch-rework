@@ -7,6 +7,7 @@ export const ExtraLabyrynth2 = () => {
   const { setDidEnter } = useStore();
   const [opacity, setOpacity] = useState(0);
   const [fadeToBlack, setFadeToBlack] = useState(false);
+  const [showText, setShowText] = useState(true);
   const navigate = useNavigate();
   const audioRef = useRef(new Audio(stairAudio));
 
@@ -26,6 +27,11 @@ export const ExtraLabyrynth2 = () => {
 
     return () => clearTimeout(timer);
   }, []);
+  useEffect(() => {
+    setTimeout(() => {
+      setShowText(false);
+    }, 3000);
+  });
 
   return (
     <div
@@ -42,11 +48,18 @@ export const ExtraLabyrynth2 = () => {
         backgroundColor: fadeToBlack ? "black" : "transparent",
       }}
     >
-      <div className="labyrynth_buttons">
-        <div className="labyrynth_left_button" onClick={handleGoLeft}>
-          налево
+      {showText ? (
+        <div className="gameover_text">
+          странно, раньше здесь
+          <br /> не было этой двери
         </div>
-      </div>
+      ) : (
+        <div className="labyrynth_buttons">
+          <div className="labyrynth_left_button" onClick={handleGoLeft}>
+            налево
+          </div>
+        </div>
+      )}
     </div>
   );
 };

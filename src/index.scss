@@ -56,8 +56,6 @@ video::-webkit-media-controls {
   letter-spacing: 0.5px;
 }
 
-.maze_run_button_text {
-}
 .sub_title {
   font-size: 24px;
   letter-spacing: 0.5px;
@@ -697,7 +695,23 @@ video::-webkit-media-controls {
   font-size: 20px;
   margin-left: 5%;
 }
+.dlc_end_container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
 
+.message_get_away {
+  bottom: 35%;
+  position: absolute;
+  font-size: 30px;
+  left: 35%;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
 .track_info_and_play_button {
   display: flex;
   height: 487px;
