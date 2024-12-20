@@ -56,8 +56,6 @@ video::-webkit-media-controls {
   letter-spacing: 0.5px;
 }
 
-.maze_run_button_text {
-}
 .sub_title {
   font-size: 24px;
   letter-spacing: 0.5px;
@@ -697,7 +695,23 @@ video::-webkit-media-controls {
   font-size: 20px;
   margin-left: 5%;
 }
+.dlc_end_container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
 
+.message_get_away {
+  bottom: 35%;
+  position: absolute;
+  font-size: 30px;
+  left: 35%;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
 .track_info_and_play_button {
   display: flex;
   height: 487px;
@@ -910,6 +924,12 @@ input::-webkit-inner-spin-button {
   border-radius: 10px;
   box-shadow: 0px 0px 3px black;
 }
+.dlc_card {
+  height: 525px;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 3px black;
+}
 
 .reader_main_container {
   transition: opacity 3s ease, background-color 3s ease; /* Плавный переход для opacity и background-color */
@@ -1030,6 +1050,9 @@ input::-webkit-inner-spin-button {
 .gameover_text {
   font-size: 25px;
   text-align: center;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 10px 10px;
+  border-radius: 10px;
 }
 
 .gameover_press_me {
@@ -1164,7 +1187,90 @@ input::-webkit-inner-spin-button {
   box-sizing: border-box;
   animation: animloader 1s linear infinite;
 }
+.beauty_main_container {
+  transition: opacity 1s, background-color 1s;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: flex-end;
+  background-image: url("/src/assets/BeautyCalm.jpg");
+  background-size: cover;
+  background-position: center center;
+  opacity: 1;
+  background-color: transparent;
+}
+.message_container {
+  width: 80%;
+  cursor: pointer;
+}
+.message_back_button {
+  margin-bottom: 50px;
+  font-size: 18px;
+  position: absolute;
+  left: 5%;
+  bottom: 15px;
+  font-size: 50px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
+.message_box {
+  display: flex;
+  height: 80px;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  margin-bottom: 50px;
+  border-radius: 15px;
+  border: 1px solid slategrey;
+  justify-content: flex-start;
+  font-size: 18px;
+  white-space: break-spaces;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+}
+.message_speaker {
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 130px;
+  border-radius: 5px 5px 0px 0px;
+  display: flex;
+  justify-content: center;
+  margin-left: 15px;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+}
 
+.message_selector {
+  position: absolute;
+  display: flex;
+  width: 65%;
+  height: 200px;
+  bottom: 35%;
+  background: rgba(0, 0, 0, 0.5);
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 30px;
+  border-radius: 50px;
+}
+.game_over_message {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.game_over_text {
+  font-size: 25px;
+  cursor: pointer;
+  &:hover {
+    text-shadow: 0px 0px 3px white;
+  }
+}
 @keyframes animloader {
   0% {
     box-shadow: -72px 0 #ce0000 inset;
@@ -1178,8 +1284,18 @@ input::-webkit-inner-spin-button {
   .maze_main_buttons_container {
     width: 90%;
   }
+  .message_box {
+    font-size: 11px;
+  }
+  .message_speaker {
+    width: 90px;
+  }
   .track_page_video {
     height: 250px;
+    width: 250px;
+  }
+  .dlc_card {
+    height: 350px;
     width: 250px;
   }
   .buttons_container {
@@ -1329,6 +1445,9 @@ input::-webkit-inner-spin-button {
     height: 80vh; /* Автоматическая высота */
     object-fit: cover; /* Обрезать изображение по центру */
   }
+  .message_container {
+    width: 65%;
+  }
 
   .text-overlay {
     position: absolute;
@@ -1437,5 +1556,18 @@ input::-webkit-inner-spin-button {
   }
   .hero {
     font-size: 25px;
+  }
+  .message_back_button {
+    bottom: -6%;
+    left: 2%;
+  }
+  .message_box {
+    height: 120px;
+  }
+  .message_selector {
+    width: 95%;
+    height: 230px;
+    font-size: 17px;
+    text-align: center;
   }
 }

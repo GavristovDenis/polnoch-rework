@@ -46,6 +46,11 @@ export const Labyrynth4 = () => {
       navigate("/5");
     }, 3000);
   };
+  const handleCloseModal = () => {
+    setTimeout(() => {
+      setShowModal(false);
+    }, 500);
+  };
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -84,10 +89,7 @@ export const Labyrynth4 = () => {
           </div>
           <br />
           <br />
-          <div
-            className="maze_modal_close_button"
-            onClick={() => setShowModal(false)}
-          >
+          <div className="maze_modal_close_button" onClick={handleCloseModal}>
             закрыть
           </div>
         </div>

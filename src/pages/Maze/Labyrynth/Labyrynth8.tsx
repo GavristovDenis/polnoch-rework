@@ -7,6 +7,7 @@ export const Labyrynth8 = () => {
   const { setDidEnter } = useStore();
   const [opacity, setOpacity] = useState(0);
   const [fadeToBlack, setFadeToBlack] = useState(false);
+
   const navigate = useNavigate();
   const audioRef = useRef(new Audio(stairAudio));
 
