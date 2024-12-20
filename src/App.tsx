@@ -79,13 +79,14 @@ function App() {
             <Route path="/23" element={<BadLabyrynth3 />} />
             <Route path="/extra_end" element={<ExtraEnd />} />
             <Route path="/end" element={<End />} />
+            <Route path="/3" element={<Labyrynth3 />} />
+            <Route path="/12" element={<ExtraLabyrynth2 />} />
+            <Route path="/beauty" element={<Beauty />} />
+            <Route path="/game_over" element={<GameOver />} />
+            <Route path="/dlc_end" element={<DlcEnd />} />
+            <Route path="/dlc_video" element={<EndVideo />} />
           </Route>
-          <Route path="/3" element={<Labyrynth3 />} />
-          <Route path="/12" element={<ExtraLabyrynth2 />} />
-          <Route path="/beauty" element={<Beauty />} />
-          <Route path="/game_over" element={<GameOver />} />
-          <Route path="/dlc_end" element={<DlcEnd />} />
-          <Route path="/dlc_video" element={<EndVideo />} />
+
           {/* <Route path="/neverland" element={<Neverland />} />
           <Route path="/mistake" element={<Mistake />} />
           <Route path="/consequences" element={<Consequences />} />
