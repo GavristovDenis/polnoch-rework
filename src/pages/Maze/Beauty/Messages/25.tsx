@@ -1,5 +1,6 @@
 import { FC } from "react";
 import { MessageBoxProps } from "../../../../types/MessageBox";
+
 export const TwentyFive: FC<MessageBoxProps> = ({ setDialogueStage }) => {
   return (
     <>

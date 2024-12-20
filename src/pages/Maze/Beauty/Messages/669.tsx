@@ -1,9 +1,14 @@
-import { FC, useEffect } from "react";
+import { FC, useEffect, useRef } from "react";
 import { MessageBoxPropsPause } from "../../../../types/MessageBox";
+import Sound from "../../../../assets/v3.mp3";
 export const SixSixNine: FC<MessageBoxPropsPause> = ({
   setDialogueStage,
   handlePause,
 }) => {
+  const soundRef = useRef(new Audio(Sound));
+  useEffect(() => {
+    soundRef.current.play();
+  }, []);
   useEffect(() => {
     handlePause();
   }, []);

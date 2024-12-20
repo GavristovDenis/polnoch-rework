@@ -1,6 +1,6 @@
 import { FC, useEffect, useRef } from "react";
 import { MessageBoxProps } from "../../../../types/MessageBox";
-import Sound from "../../../../assets/v3.mp3";
+import Sound from "../../../../assets/v2.mp3";
 export const TwentyTwo: FC<MessageBoxProps> = ({ setDialogueStage }) => {
   const soundRef = useRef(new Audio(Sound));
   useEffect(() => {

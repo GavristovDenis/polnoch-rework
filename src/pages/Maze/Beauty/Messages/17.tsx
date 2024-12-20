@@ -1,6 +1,12 @@
-import { FC } from "react";
+import { FC, useEffect, useRef } from "react";
 import { MessageBoxProps } from "../../../../types/MessageBox";
+import Sound from "../../../../assets/v2.mp3";
+
 export const Seventeen: FC<MessageBoxProps> = ({ setDialogueStage }) => {
+  const soundRef = useRef(new Audio(Sound));
+  useEffect(() => {
+    soundRef.current.play();
+  }, []);
   return (
     <>
       <div
@@ -15,7 +21,7 @@ export const Seventeen: FC<MessageBoxProps> = ({ setDialogueStage }) => {
       >
         <div className="message_speaker">Красота</div>
         <div className="message_box">
-          самый действенный инструмент для исправления несовершенств - это...
+          самый действенный инструмент для исправления несовершенств - это?
         </div>
       </div>
     </>
