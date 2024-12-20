@@ -1304,7 +1304,7 @@ input::-webkit-inner-spin-button {
   }
   .main_gif {
     width: 100%;
-    height: 90vh; /* Автоматическая высота */
+    height: 100vh; /* Автоматическая высота */
     object-fit: cover; /* Обрезать изображение по центру */
   }
   .gif_button {
@@ -1441,8 +1441,8 @@ input::-webkit-inner-spin-button {
   }
 
   .main_gif {
-    width: 99%; /* Ширина изображения равна ширине контейнера */
-    height: 80vh; /* Автоматическая высота */
+    width: 100%; /* Ширина изображения равна ширине контейнера */
+    height: 100vh; /* Автоматическая высота */
     object-fit: cover; /* Обрезать изображение по центру */
   }
   .message_container {
