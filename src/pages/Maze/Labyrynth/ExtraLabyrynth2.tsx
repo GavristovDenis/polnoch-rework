@@ -29,7 +29,7 @@ export const ExtraLabyrynth2 = () => {
   }, []);
   useEffect(() => {
     setTimeout(() => {
-      setShowText(true);
+      setShowText(false);
     }, 3000);
   });
 
