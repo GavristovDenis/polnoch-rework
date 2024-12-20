@@ -20,7 +20,7 @@ export const Nine: FC<MessageBoxProps> = ({ setDialogueStage }) => {
           className="message_box"
           onClick={() => setDialogueStage((prev) => prev + 1)}
         >
-          он прошлое, он непрощёный, он непреодолимый. если ты его позвал, он
+          он прошлое, он непрощённый, он непреодолимый. если ты его позвал, он
           уже никогда тебя не покинет. он моё начало. он был с ней заодно.
         </div>
       </div>
