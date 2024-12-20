@@ -166,7 +166,7 @@ export const Beauty = () => {
             ? `url(${BeautyDoorOpen})`
             : `url(${BeautyCalm})`,
         backgroundSize: "cover",
-        backgroundPosition: "center",
+        backgroundPosition: "top center",
         opacity: fadeToBlack ? 0 : opacity,
         backgroundColor: fadeToBlack ? "black" : "transparent",
       }}
