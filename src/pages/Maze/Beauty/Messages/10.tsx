@@ -16,7 +16,7 @@ export const Ten: FC<MessageBoxProps> = ({ setDialogueStage }) => {
           onClick={() => setDialogueStage((prev) => prev + 1)}
         >
           она всё знала, она видела, как я схожу с ума, и молча улыбалась. кем
-          надо быть, чтобы продать родную дочь
+          надо быть, чтобы продать родную дочь.
         </div>
       </div>
     </>

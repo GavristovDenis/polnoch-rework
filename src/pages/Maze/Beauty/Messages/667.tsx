@@ -7,7 +7,7 @@ export const SixSixSeven: FC<MessageBoxProps> = ({ setDialogueStage }) => {
         <div className="message_speaker">Красота</div>
         <div className="message_box">
           нужный мастер манипуляций. ты же и себя обмануть не можешь. ты
-          думаешь, я безумна. я думаю, ты покойник
+          думаешь, я безумна. ты больше не будешь так думать.
         </div>
       </div>
     </>

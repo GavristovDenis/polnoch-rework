@@ -21,7 +21,7 @@ export const ThirtyFive: FC<MessageBoxProps> = ({ setDialogueStage }) => {
         <div className="message_speaker">Красота</div>
         <div className="message_box">
           лишний слишком много болтает. лишний слишком любопытный. лишнему пора
-          замолчать навсегда. время ужинать.
+          замолчать навсегда.
         </div>
       </div>
     </>

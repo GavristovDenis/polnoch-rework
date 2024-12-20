@@ -1,14 +1,27 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import walkStone from "../../../../assets/walkStone.mp3";
 export const DlcEnd = () => {
   const [dialogueStage, setDialogueStage] = useState(1);
   const [opacity, setOpacity] = useState(0);
   const [fadeToBlack, setFadeToBlack] = useState(false);
+  const walkStoneRef = useRef(new Audio(walkStone));
 
   const navigate = useNavigate();
 
   useEffect(() => {
+    walkStoneRef.current.play();
     setOpacity(1);
+    const handleEnded = () => {
+      walkStoneRef.current.currentTime = 0; // Сбрасываем время воспроизведения
+      walkStoneRef.current.play(); // Запускаем воспроизведение заново
+    };
+
+    walkStoneRef.current.addEventListener("ended", handleEnded);
+
+    return () => {
+      walkStoneRef.current.removeEventListener("ended", handleEnded);
+    };
   }, []);
   const handleExit = () => {
     setFadeToBlack(true);

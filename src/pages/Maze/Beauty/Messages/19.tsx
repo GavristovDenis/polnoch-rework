@@ -19,7 +19,7 @@ export const Nineteen: FC<MessageBoxProps> = ({ setDialogueStage }) => {
         <div className="message_speaker">Красота</div>
         <div className="message_box">
           мой лучший помощник. мой верный друг. взгляни на меня. он сделал меня
-          снова прекрасной. а ты снова оказался прав. остался последний
+          снова прекрасной. а ты снова оказался прав. остался последний.
         </div>
       </div>
     </>

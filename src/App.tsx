@@ -66,7 +66,7 @@ function App() {
             {/* <Route path="/maze" element={<Maze />} /> */}
             <Route path="/labyrynth" element={<Labyrynth />} />
             <Route path="/2" element={<Labyrynth2 />} />
-            <Route path="/3" element={<Labyrynth3 />} />
+
             <Route path="/4" element={<Labyrynth4 />} />
             <Route path="/5" element={<Labyrynth5 />} />
             <Route path="/6" element={<Labyrynth6 />} />
@@ -80,6 +80,7 @@ function App() {
             <Route path="/extra_end" element={<ExtraEnd />} />
             <Route path="/end" element={<End />} />
           </Route>
+          <Route path="/3" element={<Labyrynth3 />} />
           <Route path="/12" element={<ExtraLabyrynth2 />} />
           <Route path="/beauty" element={<Beauty />} />
           <Route path="/game_over" element={<GameOver />} />
