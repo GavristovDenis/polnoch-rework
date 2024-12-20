@@ -13,7 +13,7 @@ export const ThirtyFour: FC<MessageBoxProps> = ({ setDialogueStage }) => {
         className="message_container"
         onClick={() => setDialogueStage((prev) => prev + 1)}
       >
-        <div className="message_speaker">...</div>
+        <div className="message_speaker">Красота</div>
         <div className="message_box">...</div>
       </div>
     </>

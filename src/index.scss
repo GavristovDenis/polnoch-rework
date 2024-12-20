@@ -1432,6 +1432,9 @@ input::-webkit-inner-spin-button {
     height: 80vh; /* Автоматическая высота */
     object-fit: cover; /* Обрезать изображение по центру */
   }
+  .message_container {
+    width: 65%;
+  }
 
   .text-overlay {
     position: absolute;
