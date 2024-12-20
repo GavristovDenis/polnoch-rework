@@ -16,7 +16,7 @@ export const TwentyFive: FC<MessageBoxProps> = ({ setDialogueStage }) => {
       >
         <div className="message_speaker">...</div>
         <div className="message_box">
-          чтобы выбраться, тебе нужно полюбить себя такой. прости, я будто
+          чтобы умереть, тебе нужно полюбить себя такой. прости, я будто
           почувствовал, что ты говоришь моими губами.
         </div>
       </div>

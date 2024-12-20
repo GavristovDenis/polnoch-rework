@@ -16,7 +16,7 @@ export const SixSixNine: FC<MessageBoxPropsPause> = ({
     <>
       <div className="message_container" onClick={() => setDialogueStage(1000)}>
         <div className="message_speaker">Красота</div>
-        <div className="message_box">ненавижу свою мать</div>
+        <div className="message_box">ненавижу!</div>
       </div>
     </>
   );
