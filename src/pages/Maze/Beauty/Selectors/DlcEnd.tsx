@@ -12,16 +12,6 @@ export const DlcEnd = () => {
   useEffect(() => {
     walkStoneRef.current.play();
     setOpacity(1);
-    const handleEnded = () => {
-      walkStoneRef.current.currentTime = 0; // Сбрасываем время воспроизведения
-      walkStoneRef.current.play(); // Запускаем воспроизведение заново
-    };
-
-    walkStoneRef.current.addEventListener("ended", handleEnded);
-
-    return () => {
-      walkStoneRef.current.removeEventListener("ended", handleEnded);
-    };
   }, []);
   const handleExit = () => {
     setFadeToBlack(true);
