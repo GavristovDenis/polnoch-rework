@@ -20,7 +20,7 @@ export const SixSixSix: FC<MessageBoxPropsPause> = ({
       >
         <div className="message_speaker">Красота</div>
         <div className="message_box">
-          ты хочешь спастить. но ты не хочешь спасать. нужный думает лишь о
+          ты хочешь спастись. но ты не хочешь спасать. нужный думает лишь о
           себе. нужный причиняет боль. ты же боишься.
         </div>
       </div>
