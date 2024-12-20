@@ -136,6 +136,7 @@ export const Beauty = () => {
               dialogueStage === 667 ||
               dialogueStage === 668 ||
               dialogueStage === 669 ||
+              dialogueStage === 670 ||
               dialogueStage === 35 ||
               dialogueStage === 700
             ? `url(${BeautyAngry})`
