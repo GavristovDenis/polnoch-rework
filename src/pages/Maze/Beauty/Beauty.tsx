@@ -130,6 +130,7 @@ export const Beauty = () => {
               dialogueStage === 16 ||
               dialogueStage === 19 ||
               dialogueStage === 20 ||
+              dialogueStage === 21 ||
               dialogueStage === 34
             ? `url(${BeautyThink})`
             : dialogueStage === 9 ||
@@ -140,6 +141,7 @@ export const Beauty = () => {
               dialogueStage === 669 ||
               dialogueStage === 670 ||
               dialogueStage === 35 ||
+              dialogueStage === 36 ||
               dialogueStage === 700
             ? `url(${BeautyAngry})`
             : dialogueStage === 11 ||
