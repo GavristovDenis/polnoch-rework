@@ -58,8 +58,9 @@ function App() {
         <Routes>
           <Route path="/" element={<Main />} />
           <Route path="*" element={<NotFound />} />
-          <Route path="/light" element={<Light />} />
+
           <Route element={<PrivateCypherRoute />}>
+            <Route path="/light" element={<Light />} />
             <Route path="/reader" element={<Reader />} />
             <Route path="/cypher" element={<Cypher />} />
             <Route path="/run_away" element={<RunAwayPage />} />
